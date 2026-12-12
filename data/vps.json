@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-12",
+  "version": "2026-12-13",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
-      "value": "88",
+      "value": "87",
       "label": "收录服务商"
     },
     {
@@ -131,7 +131,7 @@
   "nat": [
     {
       "name": "TierHive",
-      "url": "https://tierhive.com/r/4FB89FE7369E",
+      "url": "https://go.uukk.de/tierhive",
       "desc": "按小时计费 / /24 内网隔离 / HAProxy 端口转发 / IPv6 /64",
       "badge": "按时计费"
     },
@@ -942,24 +942,12 @@
         "codes": [
           "us"
         ]
-      },
-      {
-        "name": "Hostdzire",
-        "url": "https://hostdzire.com/",
-        "regionText": "印度/美国/德国",
-        "feature": "印度机房 / 南亚优化 / 低价",
-        "price": "$2/月起",
-        "codes": [
-          "in",
-          "us",
-          "de"
-        ]
       }
     ],
     "NAT低价机": [
       {
         "name": "TierHive",
-        "url": "https://tierhive.com/r/4FB89FE7369E",
+        "url": "https://go.uukk.de/tierhive",
         "regionText": "新加坡/欧美多地",
         "feature": "按小时计费 / 自动化 NAT",
         "price": "$0.1/月起",
@@ -1403,5 +1391,5 @@
       "href": "https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/"
     }
   ],
-  "total": 88
+  "total": 87
 }

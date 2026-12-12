@@ -3,11 +3,11 @@
 ![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/vps-recommendations-2026)
 ![Stars](https://img.shields.io/github/stars/everett7623/vps-recommendations-2026?style=social)
 ![Forks](https://img.shields.io/github/forks/everett7623/vps-recommendations-2026?style=social)
-![Included](https://img.shields.io/badge/Included-88%20Providers-informational)
+![Included](https://img.shields.io/badge/Included-87%20Providers-informational)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 88 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-12）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-13）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -159,7 +159,7 @@
 
 低价年付与入门练手机，适合轻量服务、备用节点与学习用途；年付前先看续费价格。
 
-共 11 家。
+共 10 家。
 
 | 服务商 | 地区 | 特点 | 参考价格 | 购买 |
 |---|---|---|---|---|
@@ -173,7 +173,6 @@
 | **Realtoxmedia** | 美国/德国/荷兰 | 大带宽 / 存储优化 / 媒体 | $3/月起 | [官网直达](https://go.uukk.de/realtoxmedia) |
 | **GreenCloudVPS** | 全球多地 | 多机房 / 高性能 / 促销频繁 | $20-150/年 | [官网直达](https://go.uukk.de/greencloudvps) |
 | **ColoCrossing** | 美国 | 老牌机房 / 超低价促销 | $10-50/年 | [官网直达](https://go.uukk.de/ccs) |
-| **Hostdzire** | 印度/美国/德国 | 印度机房 / 南亚优化 / 低价 | $2/月起 | [官网直达](https://hostdzire.com/) |
 
 ---
 
@@ -185,7 +184,7 @@
 
 | 服务商 | 地区 | 特点 | 参考价格 | 购买 |
 |---|---|---|---|---|
-| **TierHive** | 新加坡/欧美多地 | 按小时计费 / 自动化 NAT | $0.1/月起 | [官网直达](https://tierhive.com/r/4FB89FE7369E) |
+| **TierHive** | 新加坡/欧美多地 | 按小时计费 / 自动化 NAT | $0.1/月起 | [官网直达](https://go.uukk.de/tierhive) |
 | **虚妄猫 (Nomao)** | 香港/日本/美国 | 共享 IP / NAT / 端口转发 | ¥9.9/月起 | [官网直达](https://go.uukk.de/nomao) |
 | **WebHorizon** | 亚太/欧洲 | IPv4 NAT + IPv6 | $12/年起 | [官网直达](https://my.webhorizon.net/) |
 | **WAP.ac** | 香港/台湾/美国 | 极低价 NAT / IPv6 Only | $1/年起 | [官网直达](https://go.uukk.de/wapac) |
