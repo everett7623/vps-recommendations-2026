@@ -1,0 +1,93 @@
+name: Sync from VPSKnow
+
+on:
+  schedule:
+    # Daily at 01:37 UTC (09:37 Asia/Shanghai); avoid the busy top of the hour.
+    - cron: '37 1 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Preview only (no data will be committed)'
+        type: boolean
+        default: false
+      source_ref:
+        description: 'Optional VPSKnow branch/tag/SHA override'
+        type: string
+        required: false
+        default: ''
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      VPSKNOW_SOURCE_REPO: ${{ secrets.VPSKNOW_SOURCE_REPO }}
+      VPSKNOW_SOURCE_REF: ${{ github.event.inputs.source_ref || secrets.VPSKNOW_SOURCE_REF || 'main' }}
+      VPSKNOW_DATA_PATH: ${{ secrets.VPSKNOW_DATA_PATH || 'src/data/vpsProviders.ts' }}
+
+    steps:
+      - name: Checkout this repo
+        uses: actions/checkout@v4
+
+      - name: Check private VPSKnow sync config
+        env:
+          VPSKNOW_SYNC_TOKEN: ${{ secrets.VPSKNOW_SYNC_TOKEN }}
+        run: |
+          if [ -z "$VPSKNOW_SOURCE_REPO" ]; then
+            echo "::error::Missing secret VPSKNOW_SOURCE_REPO. Set it to the private source repo, for example owner/repo."
+            exit 1
+          fi
+          if [ -z "$VPSKNOW_SYNC_TOKEN" ]; then
+            echo "::error::Missing secret VPSKNOW_SYNC_TOKEN. It must have read access to the private VPSKnow source repo."
+            exit 1
+          fi
+          echo "Source repo: configured via secret"
+          echo "Source ref: $VPSKNOW_SOURCE_REF"
+          echo "Data path: $VPSKNOW_DATA_PATH"
+
+      - name: Checkout VPSKnow source
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.VPSKNOW_SOURCE_REPO }}
+          ref: ${{ env.VPSKNOW_SOURCE_REF }}
+          path: _vpsknow
+          fetch-depth: 1
+          token: ${{ secrets.VPSKNOW_SYNC_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Validate VPSKnow data source
+        run: |
+          source_file="_vpsknow/$VPSKNOW_DATA_PATH"
+          if [ ! -s "$source_file" ]; then
+            echo "::error::Configured data path not found: $source_file"
+            exit 1
+          fi
+          echo "Using data source: $source_file"
+
+      - name: Sync data and generate README
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            node scripts/sync-from-vpsknow.js --dry-run
+          else
+            node scripts/sync-from-vpsknow.js
+            node scripts/generate-readme.js
+            node scripts/validate-json.js
+          fi
+
+      - name: Commit changes
+        if: github.event.inputs.dry_run != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/vps.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: 每日同步 VPSKnow VPS 数据"
+            git push
+          fi
