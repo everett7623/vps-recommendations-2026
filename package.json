@@ -1,0 +1,18 @@
+{
+  "name": "vps-recommendations-sync",
+  "version": "1.0.0",
+  "description": "Sync tool: VPSKnow vpsProviders.ts → vps.json → generated README",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-from-vpsknow.js",
+    "sync:dry": "node scripts/sync-from-vpsknow.js --dry-run",
+    "generate": "node scripts/generate-readme.js",
+    "sync:full": "node scripts/sync-from-vpsknow.js && node scripts/generate-readme.js",
+    "validate": "node scripts/validate-json.js && node scripts/generate-readme.js --check"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
