@@ -1,0 +1,4 @@
+node_modules/
+_vpsknow/
+.DS_Store
+*.log
