@@ -252,6 +252,8 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| CloudCone 洛杉矶 DC4 年付 $9.5/年测评 | $9.5/年 / 3TB / 1G 口 / 昼夜对比 | [查看测评](https://www.vpsknow.com/reviews/vps/cloudcone-la-dc4-9-5y-review/) |
+| Haruka 英国一周年限量款 VPS 测评 | $14.99/年 / 英国原生双栈 / 昼夜对比 | [查看测评](https://www.vpsknow.com/reviews/vps/haruka-gb-anniversary-ryzen-review/) |
 | Yinnet 荫云美国双 ISP VPS 测评 | $32/年双 ISP / 昼夜对比 / ChatGPT / CF 风控 | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-us-isp-1-review/) |
 | NCCK 首尔双 IP 住宅 VPS 测评 | 韩国原生住宅 / CN2 双 IP / 22:00 晚高峰 | [查看测评](https://www.vpsknow.com/reviews/vps/ncck-kr-residential-pro-review/) |
 | AkileCloud 圣何塞年付 VPS 测评 | ¥40/年 / 昼夜对比 / AI/CF 风控 | [查看测评](https://www.vpsknow.com/reviews/vps/akilecloud-sjc-bgp-1024m-review/) |

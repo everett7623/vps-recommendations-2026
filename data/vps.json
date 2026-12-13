@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "14",
+      "value": "16",
       "label": "篇实测测评"
     },
     {
@@ -1260,6 +1260,26 @@
     }
   ],
   "reviewTracks": [
+    {
+      "title": "CloudCone 洛杉矶 DC4 年付 $9.5/年测评",
+      "desc": "记录洛杉矶 DC4 1C / 0.5G / 30G / 3TB（$9.5/年、1G 口）昼夜双时段实测：1G 国际口稳跑且 ChatGPT / Gemini 直开、25 端口开放，但全天候经 AS63956 绕路丢包（ITDog 电信 10%–26% 丢包、粤移动绕欧）且 CF 风险 86–89/100。",
+      "focus": [
+        "$9.5/年",
+        "3TB / 1G 口",
+        "昼夜对比"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/cloudcone-la-dc4-9-5y-review/"
+    },
+    {
+      "title": "Haruka 英国一周年限量款 VPS 测评",
+      "desc": "记录英国考文垂 1C1G / 8G / 500Mbps（$14.99/年）昼夜双时段实测：EPYC-Milan 高单核、500M 口稳跑且英国原生 IPv4 直开 ChatGPT / Gemini，但电信连续两晚丢包 11%–36%、8G 盘极紧且 CF 风险 80–89/100。",
+      "focus": [
+        "$14.99/年",
+        "英国原生双栈",
+        "昼夜对比"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/haruka-gb-anniversary-ryzen-review/"
+    },
     {
       "title": "Yinnet 荫云美国双 ISP VPS 测评",
       "desc": "记录美國雙ISP| VPS ①（$32/年续费同价、100Mbps）昼夜双时段实测：洛杉矶原生 AS2914 双 ISP、ChatGPT 与 Gemini 直开，但三网 4837 晚高峰丢包且亚太发速骤降、YouTube 免登录弹机器人验证且 CF 风险 92/100。",
