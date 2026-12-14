@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13",
+  "version": "2026-12-14",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "16",
+      "value": "17",
       "label": "篇实测测评"
     },
     {
@@ -64,7 +64,7 @@
     {
       "name": "华纳云",
       "url": "https://go.uukk.de/hncloud",
-      "desc": "香港 CN2 GIA / 大带宽 DDoS 防护 / 建站",
+      "desc": "香港/日本优化线路 / 大带宽 DDoS 防护 / 建站",
       "badge": "高防建站"
     },
     {
@@ -144,7 +144,7 @@
     {
       "name": "WebHorizon",
       "url": "https://my.webhorizon.net/",
-      "desc": "日本、新加坡等亚太节点 / IPv4 NAT + IPv6",
+      "desc": "日本、马来西亚等亚太节点 / IPv4 NAT + IPv6",
       "badge": "亚太节点"
     },
     {
@@ -185,11 +185,12 @@
       {
         "name": "华纳云",
         "url": "https://go.uukk.de/hncloud",
-        "regionText": "香港/美国/新加坡",
+        "regionText": "香港/日本/美国/新加坡",
         "feature": "CN2 GIA 直连 / 自带大带宽 DDoS 高防",
         "price": "¥24/月起",
         "codes": [
           "hk",
+          "jp",
           "us",
           "sg"
         ]
@@ -209,19 +210,22 @@
       {
         "name": "BandwagonHost",
         "url": "https://go.uukk.de/bwg",
-        "regionText": "美国/香港/日本",
+        "regionText": "香港/日本/新加坡/美国/加拿大/荷兰/阿联酋",
         "feature": "CN2 GIA / DC6 / DC9",
         "price": "$49-500/年",
         "codes": [
-          "us",
           "hk",
-          "jp"
+          "jp",
+          "sg",
+          "us",
+          "ca",
+          "nl"
         ]
       },
       {
         "name": "LightLayer",
         "url": "https://go.uukk.de/lightlayer",
-        "regionText": "香港/日本/新加坡/台湾/美国",
+        "regionText": "香港/日本/新加坡/台湾/菲律宾/美国",
         "feature": "BGP 优化 / 亚洲直连 / 原生 IP",
         "price": "$5-100/月",
         "codes": [
@@ -229,6 +233,7 @@
           "jp",
           "sg",
           "tw",
+          "ph",
           "us"
         ]
       },
@@ -245,15 +250,17 @@
       {
         "name": "V.PS",
         "url": "https://go.uukk.de/vps",
-        "regionText": "荷兰/香港/日本/美国/德国/澳大利亚",
+        "regionText": "香港/日本/新加坡/美国/英国/德国/荷兰/澳大利亚等10国",
         "feature": "CN2 GIA / 9929 / CMIN2",
         "price": "€4-50/月",
         "codes": [
-          "nl",
           "hk",
           "jp",
+          "sg",
           "us",
+          "gb",
           "de",
+          "nl",
           "au"
         ]
       },
@@ -273,38 +280,46 @@
       {
         "name": "GigsGigsCloud",
         "url": "https://go.uukk.de/gigsgigs",
-        "regionText": "马来西亚/香港/日本/美国",
+        "regionText": "香港/日本/新加坡/马来西亚/菲律宾/美国",
         "feature": "CN2 GIA / 日本软银",
         "price": "$5-150/月",
         "codes": [
-          "my",
           "hk",
           "jp",
+          "sg",
+          "my",
+          "ph",
           "us"
         ]
       },
       {
         "name": "Rfchost",
         "url": "https://go.uukk.de/rfchost",
-        "regionText": "美国/香港/日本",
+        "regionText": "香港/日本/新加坡/美国",
         "feature": "CN2 GIA / 一线优化",
         "price": "$8-100/月",
         "codes": [
-          "us",
           "hk",
-          "jp"
+          "jp",
+          "sg",
+          "us"
         ]
       },
       {
         "name": "Lisahost",
         "url": "https://go.uukk.de/lisahost",
-        "regionText": "美国/新加坡/台湾",
+        "regionText": "香港/日本/新加坡/台湾/韩国/美国/英国/德国等9国",
         "feature": "双 ISP / AS9929 / CMIN2",
         "price": "$3-50/月",
         "codes": [
-          "us",
+          "hk",
+          "jp",
           "sg",
-          "tw"
+          "tw",
+          "kr",
+          "us",
+          "gb",
+          "de"
         ]
       },
       {
@@ -320,93 +335,109 @@
       {
         "name": "SpeedyPage",
         "url": "https://go.uukk.de/speedy",
-        "regionText": "新加坡/香港/日本/美国",
+        "regionText": "新加坡/日本/美国/英国/荷兰/澳大利亚/瑞典",
         "feature": "亚洲优化 / BGP 多线 / 高速",
         "price": "$6-80/月",
         "codes": [
           "sg",
-          "hk",
           "jp",
-          "us"
+          "us",
+          "gb",
+          "nl",
+          "au",
+          "se"
         ]
       },
       {
         "name": "ISIF",
         "url": "https://go.uukk.de/isif",
-        "regionText": "香港/日本/新加坡/美国",
+        "regionText": "香港/日本/新加坡/韩国/美国",
         "feature": "亚洲优化 / 低延迟 / CN2",
         "price": "$5-60/月",
         "codes": [
           "hk",
           "jp",
           "sg",
+          "kr",
           "us"
         ]
       },
       {
         "name": "Gomami",
         "url": "https://go.uukk.de/gomami",
-        "regionText": "香港/日本/新加坡",
+        "regionText": "香港/日本/新加坡/美国/德国",
         "feature": "亚洲优化 / 流媒体解锁",
         "price": "$7-50/月",
         "codes": [
           "hk",
           "jp",
           "sg",
-          "us"
+          "us",
+          "de"
         ]
       },
       {
         "name": "BestVM",
         "url": "https://go.uukk.de/bestvm",
-        "regionText": "日本/港台/新加坡",
+        "regionText": "香港/日本/台湾/新加坡/美国/德国",
         "feature": "IEPL / BGP / 流媒体解锁",
         "price": "¥29.5/月起",
         "codes": [
-          "jp",
           "hk",
+          "jp",
           "tw",
-          "sg"
+          "sg",
+          "us",
+          "de"
         ]
       },
       {
         "name": "Zgocloud",
         "url": "https://go.uukk.de/zgovps",
-        "regionText": "美国/日本/德国",
+        "regionText": "香港/日本/美国/德国",
         "feature": "9929 / CMIN2 / 高性能",
         "price": "$15-60/年",
         "codes": [
-          "us",
+          "hk",
           "jp",
+          "us",
           "de"
         ]
       },
       {
         "name": "AkileCloud",
         "url": "https://go.uukk.de/akile",
-        "regionText": "亚洲多地",
+        "regionText": "香港/台湾/日本/新加坡/韩国/美国/英国/德国/荷兰等12国",
         "feature": "BGP 优化 / 流媒体解锁",
         "price": "$5-150/月",
         "codes": [
-          "tw",
           "hk",
+          "tw",
           "jp",
           "sg",
-          "us"
+          "kr",
+          "us",
+          "gb",
+          "de",
+          "nl"
         ]
       },
       {
         "name": "Evoxt",
         "url": "https://go.uukk.de/evoxt",
-        "regionText": "香港/新加坡/马来西亚/日本",
+        "regionText": "香港/日本/马来西亚/美国/英国/德国/荷兰/加拿大/澳大利亚等10国",
         "feature": "亚洲低价 / 高性价比",
         "price": "$3-50/月",
         "codes": [
           "hk",
-          "sg",
+          "jp",
           "my",
           "us",
-          "jp"
+          "gb",
+          "de",
+          "nl",
+          "ca",
+          "au"
         ]
       },
       {
@@ -435,26 +466,29 @@
       {
         "name": "HighEndNetwork",
         "url": "https://go.uukk.de/highend",
-        "regionText": "美国/荷兰/新加坡",
+        "regionText": "台湾/新加坡/美国/荷兰",
         "feature": "大带宽 / 高性能 / 抗投诉",
         "price": "$5-60/月",
         "codes": [
+          "sg",
+          "tw",
           "us",
-          "nl",
-          "sg"
+          "nl"
         ]
       },
       {
         "name": "Neburst",
         "url": "https://go.uukk.de/neburst",
-        "regionText": "香港/日本/新加坡/台湾",
+        "regionText": "香港/日本/新加坡/台湾/韩国/美国",
         "feature": "三网优化 / EPYC / NVMe",
         "price": "$29.9/月起（东京）",
         "codes": [
           "hk",
           "jp",
           "sg",
-          "tw"
+          "tw",
+          "kr",
+          "us"
         ]
       },
       {
@@ -498,12 +532,13 @@
       {
         "name": "Yunyoo 云悠",
         "url": "https://go.uukk.de/yunyoo",
-        "regionText": "香港/日本/美国/英国/德国",
+        "regionText": "香港/日本/台湾/美国/英国/德国",
         "feature": "CMIN2+9929 / CN2 / 4837 / IIJ / ISP",
         "price": "¥15.99/月起（库存随产品组变化）",
         "codes": [
           "hk",
           "jp",
+          "tw",
           "us",
           "gb",
           "de"
@@ -554,22 +589,25 @@
       {
         "name": "NovixLink",
         "url": "https://go.uukk.de/novixlink",
-        "regionText": "美国（洛杉矶）",
+        "regionText": "美国（洛杉矶/拉斯维加斯）/加拿大/德国",
         "feature": "NTT 双 ISP / 9929 + CMIN2",
         "price": "7.99CAD/月起",
         "codes": [
-          "us"
+          "us",
+          "ca",
+          "de"
         ]
       },
       {
         "name": "NCCK",
         "url": "https://go.uukk.de/ncck",
-        "regionText": "韩国（首尔）/ 香港",
+        "regionText": "香港/韩国（首尔）/美国（洛杉矶）",
         "feature": "韩国原生住宅 IPv4 / Pro 起另含 CN2 优化 IPv4",
         "price": "$9.90/月起（Pro $49.90/月）",
         "codes": [
+          "hk",
           "kr",
-          "hk"
+          "us"
         ]
       },
       {
@@ -637,11 +675,14 @@
       {
         "name": "Netcup",
         "url": "https://go.uukk.de/netcup",
-        "regionText": "德国/奥地利",
+        "regionText": "新加坡/德国/荷兰/美国/奥地利",
         "feature": "德国品质 / 免税 / 独享核心",
         "price": "€2-50/月",
         "codes": [
+          "sg",
           "de",
+          "nl",
+          "us",
           "at"
         ]
       },
@@ -668,43 +709,53 @@
       {
         "name": "UpCloud",
         "url": "https://go.uukk.de/upcloud",
-        "regionText": "芬兰/德国/新加坡/美国/英国",
+        "regionText": "新/澳/美/英/德/荷/芬兰/瑞典等12国",
         "feature": "MaxIOPS SSD / 企业级稳定",
         "price": "$7-200/月",
         "codes": [
-          "fi",
-          "de",
           "sg",
+          "au",
           "us",
-          "gb"
+          "gb",
+          "de",
+          "nl",
+          "fi",
+          "se"
         ]
       },
       {
         "name": "Vultr",
         "url": "https://go.uukk.de/vultr",
-        "regionText": "全球 32+ 机房",
+        "regionText": "日/韩/新/印/澳/美/英/德/荷等20国34机房",
         "feature": "按小时计费 / 大厂 / 多机房",
         "price": "$2.50-640/月",
         "codes": [
-          "us",
-          "de",
+          "jp",
+          "kr",
           "sg",
+          "in",
+          "au",
+          "us",
           "gb",
-          "ca"
+          "de",
+          "nl"
         ]
       },
       {
         "name": "DigitalOcean",
         "url": "https://go.uukk.de/digitalocean",
-        "regionText": "美国/德国/新加坡/英国/加拿大",
+        "regionText": "新加坡/印度/澳大利亚/美国/加拿大/英国/德国/荷兰",
         "feature": "开发者生态最完善 / API 强大",
         "price": "$4-640/月",
         "codes": [
-          "us",
-          "de",
           "sg",
+          "in",
+          "au",
+          "us",
+          "ca",
           "gb",
-          "ca"
+          "de",
+          "nl"
         ]
       },
       {
@@ -720,51 +771,54 @@
       {
         "name": "Onidel",
         "url": "https://go.uukk.de/onidel",
-        "regionText": "荷兰/德国/美国",
+        "regionText": "新加坡/澳大利亚/美国/荷兰/越南",
         "feature": "高性价比 / 大带宽不限流",
         "price": "€2/月起",
         "codes": [
-          "nl",
-          "de",
-          "us"
+          "sg",
+          "au",
+          "us",
+          "nl"
         ]
       },
       {
         "name": "Terabix",
         "url": "https://go.uukk.de/terabix",
-        "regionText": "美国/德国/荷兰",
+        "regionText": "马来西亚（柔佛）",
         "feature": "NVMe 高性能 / 低延迟",
         "price": "$3/月起",
         "codes": [
-          "us",
-          "de",
-          "nl"
+          "my"
         ]
       },
       {
         "name": "AlphaVPS",
         "url": "https://go.uukk.de/alphavps",
-        "regionText": "保加利亚/荷兰/美国",
+        "regionText": "德国/英国/美国/保加利亚",
         "feature": "欧洲低价 / 大带宽",
         "price": "€2/月起",
         "codes": [
-          "bg",
-          "nl",
-          "us"
+          "de",
+          "gb",
+          "us",
+          "bg"
         ]
       },
       {
         "name": "AlexHost",
         "url": "https://go.uukk.de/alexhost",
-        "regionText": "欧洲多地区",
+        "regionText": "美国/英国/荷兰/法国/芬兰/摩尔多瓦/瑞典/保加利亚等10国",
         "feature": "NVMe / 独立 IPv4 / Root / 1Gbps",
         "price": "€6/月起",
         "codes": [
-          "md",
+          "us",
+          "gb",
           "nl",
+          "fr",
+          "fi",
+          "md",
           "se",
-          "bg",
-          "fr"
+          "bg"
         ]
       },
       {
@@ -780,16 +834,17 @@
       {
         "name": "Kuroit",
         "url": "https://go.uukk.de/kuroit",
-        "regionText": "英国/美国/荷兰/德国/日本/新加坡",
+        "regionText": "日本/新加坡/印度/美国/英国/荷兰/加拿大/新西兰",
         "feature": "KVM / NVMe·SSD / 全球多地",
         "price": "£3/月起",
         "codes": [
-          "gb",
-          "us",
-          "nl",
-          "de",
           "jp",
-          "sg"
+          "sg",
+          "in",
+          "us",
+          "gb",
+          "nl",
+          "ca"
         ]
       },
       {
@@ -805,25 +860,24 @@
       {
         "name": "Ava.Hosting",
         "url": "https://go.uukk.de/ava",
-        "regionText": "德国/荷兰/美国",
+        "regionText": "摩尔多瓦（基希讷乌）",
         "feature": "KVM 虚拟化 / 高性价比",
         "price": "€2/月起",
         "codes": [
-          "de",
-          "nl",
-          "us"
+          "md"
         ]
       },
       {
         "name": "Layer",
         "url": "https://go.uukk.de/layer",
-        "regionText": "美国/荷兰/德国",
+        "regionText": "新加坡/美国/英国/荷兰",
         "feature": "高防 DDoS / 企业级抗攻击",
         "price": "$10/月起",
         "codes": [
+          "sg",
           "us",
-          "nl",
-          "de"
+          "gb",
+          "nl"
         ]
       }
     ],
@@ -841,21 +895,28 @@
       {
         "name": "Racknerd",
         "url": "https://go.uukk.de/racknerd",
-        "regionText": "美国/法国",
+        "regionText": "新加坡/美国/加拿大/英国/荷兰/法国/德国/爱尔兰",
         "feature": "低价年付 / 美国多机房",
         "price": "$10-60/年",
         "codes": [
+          "sg",
           "us",
-          "fr"
+          "ca",
+          "gb",
+          "nl",
+          "fr",
+          "de",
+          "ie"
         ]
       },
       {
         "name": "LegendVPS",
         "url": "https://go.uukk.de/legendvps",
-        "regionText": "新加坡/美国",
+        "regionText": "日本/新加坡/美国/德国",
         "feature": "低价 VPS / 入门练手",
         "price": "$0.5/月起",
         "codes": [
+          "jp",
           "sg",
           "us",
           "de"
@@ -864,83 +925,95 @@
       {
         "name": "Dasabo",
         "url": "https://go.uukk.de/dasabo",
-        "regionText": "美国/荷兰/德国",
+        "regionText": "德国（法兰克福）",
         "feature": "超低价 VPS / 入门练手",
         "price": "$1/月起",
         "codes": [
-          "us",
-          "nl",
           "de"
         ]
       },
       {
         "name": "BageVM",
         "url": "https://go.uukk.de/bagevm",
-        "regionText": "多地区",
+        "regionText": "香港/日本/新加坡/台湾/马来西亚/美国/英国/德国",
         "feature": "多地区 / 轻量落地",
         "price": "$5-80/月",
         "codes": [
-          "us",
           "hk",
           "jp",
-          "sg"
+          "sg",
+          "tw",
+          "my",
+          "us",
+          "gb",
+          "de"
         ]
       },
       {
         "name": "Bytevirt",
         "url": "https://go.uukk.de/bytevirt",
-        "regionText": "日本/美国/新加坡/土耳其",
+        "regionText": "香港/日本/新加坡/台湾/美国/德国/荷兰/土耳其等12国（含NAT特殊出口）",
         "feature": "日本 AS2497 IIJ ISP / 固定出口",
         "price": "$25/季、$69/年（日本 ISP）",
         "codes": [
+          "hk",
           "jp",
-          "us",
           "sg",
+          "tw",
+          "us",
+          "de",
+          "nl",
           "tr"
         ]
       },
       {
         "name": "Servitro",
         "url": "https://go.uukk.de/servitro",
-        "regionText": "美国/德国/荷兰",
-        "feature": "欧美多机房低价 VPS",
+        "regionText": "德国（法兰克福）",
+        "feature": "德国法兰克福低价 VPS",
         "price": "$2/月起",
         "codes": [
-          "us",
-          "de",
-          "nl"
+          "de"
         ]
       },
       {
         "name": "Realtoxmedia",
         "url": "https://go.uukk.de/realtoxmedia",
-        "regionText": "美国/德国/荷兰",
+        "regionText": "德国（费尔贝特）",
         "feature": "大带宽 / 存储优化 / 媒体",
         "price": "$3/月起",
         "codes": [
-          "us",
-          "de",
-          "nl"
+          "de"
         ]
       },
       {
         "name": "GreenCloudVPS",
         "url": "https://go.uukk.de/greencloudvps",
-        "regionText": "全球多地",
+        "regionText": "香港/日本/新加坡/美国/加拿大/英国/德国/荷兰/法国等12国",
         "feature": "多机房 / 高性能 / 促销频繁",
         "price": "$20-150/年",
         "codes": [
-          "un"
+          "hk",
+          "jp",
+          "sg",
+          "us",
+          "ca",
+          "gb",
+          "de",
+          "nl",
+          "fr"
         ]
       },
       {
         "name": "ColoCrossing",
         "url": "https://go.uukk.de/ccs",
-        "regionText": "美国",
+        "regionText": "美国/加拿大/爱尔兰",
         "feature": "老牌机房 / 超低价促销",
         "price": "$10-50/年",
         "codes": [
-          "us"
+          "us",
+          "ca",
+          "ie"
         ]
       }
     ],
@@ -948,14 +1021,19 @@
       {
         "name": "TierHive",
         "url": "https://go.uukk.de/tierhive",
-        "regionText": "新加坡/欧美多地",
+        "regionText": "日本/新加坡/美国/英国/德国/荷兰/加拿大/澳大利亚/法国等12国",
         "feature": "按小时计费 / 自动化 NAT",
         "price": "$0.1/月起",
         "codes": [
+          "jp",
           "sg",
           "us",
+          "gb",
           "de",
-          "gb"
+          "nl",
+          "ca",
+          "au",
+          "fr"
         ]
       },
       {
@@ -973,37 +1051,49 @@
       {
         "name": "WebHorizon",
         "url": "https://my.webhorizon.net/",
-        "regionText": "亚太/欧洲",
+        "regionText": "日本/马来西亚柔佛（新加坡线路）/印度/荷兰/挪威",
         "feature": "IPv4 NAT + IPv6",
         "price": "$12/年起",
         "codes": [
           "jp",
-          "sg",
-          "gb"
+          "my",
+          "in",
+          "nl"
         ]
       },
       {
         "name": "WAP.ac",
         "url": "https://go.uukk.de/wapac",
-        "regionText": "香港/台湾/美国",
+        "regionText": "香港/日本/新加坡/台湾/美国/加拿大/英国/德国",
         "feature": "极低价 NAT / IPv6 Only",
         "price": "$1/年起",
         "codes": [
           "hk",
+          "jp",
+          "sg",
           "tw",
-          "us"
+          "us",
+          "ca",
+          "gb",
+          "de"
         ]
       },
       {
         "name": "Gullo's Hosting",
         "url": "https://hosting.gullo.me/",
-        "regionText": "美国/欧洲多地",
+        "regionText": "新/美/加/德/荷/法/澳/保/芬等10国",
         "feature": "NAT 鼻祖 / 极度低价",
         "price": "$2/年起",
         "codes": [
+          "sg",
           "us",
+          "ca",
           "de",
-          "bg"
+          "nl",
+          "fr",
+          "au",
+          "bg",
+          "fi"
         ]
       }
     ],
@@ -1011,25 +1101,35 @@
       {
         "name": "Oracle Cloud",
         "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm",
-        "regionText": "主区域内",
+        "regionText": "日/韩/新/印/澳/美/英/德等（主区域自选）",
         "feature": "Always Free / A1 合计 2 OCPU 12GB / 容量不保证",
         "price": "额度内免费",
         "codes": [
-          "us",
           "jp",
-          "kr"
+          "kr",
+          "sg",
+          "in",
+          "au",
+          "us",
+          "gb",
+          "de"
         ]
       },
       {
         "name": "AWS Free Tier",
         "url": "https://aws.amazon.com/free/",
-        "regionText": "美国/日本/新加坡",
+        "regionText": "港/日/新/韩/台/印/美/英等27地34 Region",
         "feature": "新户最高 $200 credits / 最长 6 个月",
         "price": "赠金额度",
         "codes": [
-          "us",
+          "hk",
           "jp",
-          "sg"
+          "sg",
+          "kr",
+          "tw",
+          "in",
+          "us",
+          "gb"
         ]
       },
       {
@@ -1047,11 +1147,20 @@
       {
         "name": "Hosthatch",
         "url": "https://go.uukk.de/hosthatch",
-        "regionText": "全球多地",
+        "regionText": "香港/日本/新加坡/韩国/美国/英国/荷兰/澳大利亚等12国",
         "feature": "大硬盘 / 多地区 / 性价比高",
         "price": "$15-100/年",
         "codes": [
-          "un"
+          "hk",
+          "jp",
+          "sg",
+          "kr",
+          "us",
+          "gb",
+          "nl",
+          "au",
+          "se",
+          "at"
         ]
       },
       {
@@ -1078,26 +1187,25 @@
       {
         "name": "EthernetServers",
         "url": "https://go.uukk.de/ethernetservers",
-        "regionText": "美国/英国/新加坡",
+        "regionText": "美国/德国/英国",
         "feature": "高防 DDoS / 大带宽",
         "price": "$3-50/月",
         "codes": [
           "us",
-          "gb",
-          "sg"
+          "de",
+          "gb"
         ]
       },
       {
         "name": "Ultra.cc",
         "url": "https://go.uukk.de/ultra",
-        "regionText": "荷兰/新加坡/英国/德国",
+        "regionText": "新加坡/荷兰/加拿大",
         "feature": "Seedbox 标杆 / NVMe / 应用多",
         "price": "€5-30/月",
         "codes": [
-          "nl",
           "sg",
-          "gb",
-          "de"
+          "nl",
+          "ca"
         ]
       },
       {
@@ -1113,10 +1221,11 @@
       {
         "name": "HostingByDesign",
         "url": "https://go.uukk.de/hostingbydesign",
-        "regionText": "荷兰/加拿大",
+        "regionText": "新加坡/荷兰/加拿大",
         "feature": "Seedbox / 独服 / 大带宽",
         "price": "€6-150/月",
         "codes": [
+          "sg",
           "nl",
           "ca"
         ]
@@ -1169,31 +1278,52 @@
       {
         "name": "OVH（美国）",
         "url": "https://us.ovhcloud.com/",
-        "regionText": "美国",
+        "regionText": "美站销售；机房在美/加/法/德/英/新/澳/印等10国",
         "feature": "独立服务器 / DDoS 防护",
         "price": "$70-450/月",
         "codes": [
-          "us"
+          "us",
+          "sg",
+          "in",
+          "au",
+          "ca",
+          "fr",
+          "de",
+          "gb"
         ]
       },
       {
         "name": "OVH（法国）",
         "url": "https://www.ovh.com/fr/",
-        "regionText": "法国（OVH 总部）",
+        "regionText": "法站销售；机房在法/德/英/美/加/新/澳/印等10国",
         "feature": "独立服务器 / 核心机房",
         "price": "€45-450/月",
         "codes": [
-          "fr"
+          "fr",
+          "sg",
+          "in",
+          "au",
+          "us",
+          "ca",
+          "de",
+          "gb"
         ]
       },
       {
         "name": "OVH（爱尔兰）",
         "url": "https://www.ovhcloud.com/en-ie/",
-        "regionText": "爱尔兰",
+        "regionText": "爱尔兰站销售（当地无机房）；机房在法/德/英/美/加/新/澳/印等10国",
         "feature": "独立服务器 / 欧洲节点",
         "price": "€45-400/月",
         "codes": [
-          "ie"
+          "fr",
+          "sg",
+          "in",
+          "au",
+          "us",
+          "ca",
+          "de",
+          "gb"
         ]
       },
       {
@@ -1212,21 +1342,36 @@
       {
         "name": "Leaseweb",
         "url": "https://www.leaseweb.com/",
-        "regionText": "全球多地",
+        "regionText": "香港/日本/新加坡/美国/加拿大/英国/德国/荷兰/澳大利亚",
         "feature": "企业级独立服务器",
         "price": "$50-500/月",
         "codes": [
-          "un"
+          "hk",
+          "jp",
+          "sg",
+          "us",
+          "ca",
+          "gb",
+          "de",
+          "nl",
+          "au"
         ]
       },
       {
         "name": "OneProvider",
         "url": "https://oneprovider.com/",
-        "regionText": "全球多地",
+        "regionText": "全球146地：港/日/新/韩/台/美/英/德等数十国",
         "feature": "独立服务器 / 大盘鸡",
         "price": "$15-200/月",
         "codes": [
-          "un"
+          "hk",
+          "jp",
+          "sg",
+          "kr",
+          "tw",
+          "us",
+          "gb",
+          "de"
         ]
       },
       {
@@ -1260,6 +1405,16 @@
     }
   ],
   "reviewTracks": [
+    {
+      "title": "NordvaCloud 法兰克福 Small VPS 测评",
+      "desc": "记录德国法兰克福 1C6G / 40G NVMe / 5TB（€4.42/月，当前缺货）08:00 白天与 20:00 晚高峰双时段实测：6G 无超售内存、高速 NVMe 与欧洲 ~800M 稳跑，GPT / Gemini / YouTube 直开；但单核实测 2.25GHz / GB6 855 低于标称，移动晚高峰飙至 405ms、电信丢包 12%–30% 且 CF 92/100。",
+      "focus": [
+        "€4.42/月 6G 内存",
+        "08:00/20:00 对比",
+        "当前缺货"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/nordvacloud-de-small-review/"
+    },
     {
       "title": "CloudCone 洛杉矶 DC4 年付 $9.5/年测评",
       "desc": "记录洛杉矶 DC4 1C / 0.5G / 30G / 3TB（$9.5/年、1G 口）昼夜双时段实测：1G 国际口稳跑且 ChatGPT / Gemini 直开、25 端口开放，但全天候经 AS63956 绕路丢包（ITDog 电信 10%–26% 丢包、粤移动绕欧）且 CF 风险 86–89/100。",
