@@ -7,7 +7,7 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-14）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-16）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -167,7 +167,7 @@
 | **Racknerd** | 新加坡/美国/加拿大/英国/荷兰/法国/德国/爱尔兰 | 低价年付 / 美国多机房 | $10-60/年 | [官网直达](https://go.uukk.de/racknerd) |
 | **LegendVPS** | 日本/新加坡/美国/德国 | 低价 VPS / 入门练手 | $0.5/月起 | [官网直达](https://go.uukk.de/legendvps) |
 | **Dasabo** | 德国（法兰克福） | 超低价 VPS / 入门练手 | $1/月起 | [官网直达](https://go.uukk.de/dasabo) |
-| **BageVM** | 香港/日本/新加坡/台湾/马来西亚/美国/英国/德国 | 多地区 / 轻量落地 | $5-80/月 | [官网直达](https://go.uukk.de/bagevm) |
+| **BageVM** | 香港/日本/新加坡/台湾/马来西亚/美国/英国/德国 | Ryzen 9950X / DNS 解锁落地（LA2 已实测） | $2.99/月起（促销年付 $14.69/年） | [官网直达](https://go.uukk.de/bagevm) |
 | **Bytevirt** | 香港/日本/新加坡/台湾/美国/德国/荷兰/土耳其等12国（含NAT特殊出口） | 日本 AS2497 IIJ ISP / 固定出口 | $25/季、$69/年（日本 ISP） | [官网直达](https://go.uukk.de/bytevirt) |
 | **Servitro** | 德国（法兰克福） | 德国法兰克福低价 VPS | $2/月起 | [官网直达](https://go.uukk.de/servitro) |
 | **Realtoxmedia** | 德国（费尔贝特） | 大带宽 / 存储优化 / 媒体 | $3/月起 | [官网直达](https://go.uukk.de/realtoxmedia) |
@@ -252,6 +252,8 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| NordvaCloud 香港 2C2G 样机 VPS 测评 | 香港样机未定价 / 移动 14–35ms / 亚太 10G 级大口 | [查看测评](https://www.vpsknow.com/reviews/vps/nordvacloud-hk-2c2g-review/) |
+| BageVM 洛杉矶 LA2 TINY（$14.69/年）测评 | $14.69/年 9950X / AI/NF 真人实测 / 08:00/20:00 对比 | [查看测评](https://www.vpsknow.com/reviews/vps/bagevm-la2-tiny-review/) |
 | NordvaCloud 法兰克福 Small VPS 测评 | €4.42/月 6G 内存 / 08:00/20:00 对比 / 当前缺货 | [查看测评](https://www.vpsknow.com/reviews/vps/nordvacloud-de-small-review/) |
 | CloudCone 洛杉矶 DC4 年付 $9.5/年测评 | $9.5/年 / 3TB / 1G 口 / 昼夜对比 | [查看测评](https://www.vpsknow.com/reviews/vps/cloudcone-la-dc4-9-5y-review/) |
 | Haruka 英国一周年限量款 VPS 测评 | $14.99/年 / 英国原生双栈 / 昼夜对比 | [查看测评](https://www.vpsknow.com/reviews/vps/haruka-gb-anniversary-ryzen-review/) |

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14",
+  "version": "2026-12-16",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "17",
+      "value": "19",
       "label": "篇实测测评"
     },
     {
@@ -936,8 +936,8 @@
         "name": "BageVM",
         "url": "https://go.uukk.de/bagevm",
         "regionText": "香港/日本/新加坡/台湾/马来西亚/美国/英国/德国",
-        "feature": "多地区 / 轻量落地",
-        "price": "$5-80/月",
+        "feature": "Ryzen 9950X / DNS 解锁落地（LA2 已实测）",
+        "price": "$2.99/月起（促销年付 $14.69/年）",
         "codes": [
           "hk",
           "jp",
@@ -1405,6 +1405,26 @@
     }
   ],
   "reviewTracks": [
+    {
+      "title": "NordvaCloud 香港 2C2G 样机 VPS 测评",
+      "desc": "记录香港 2C AMD EPYC / 2G / 40G NVMe（AS133752 Leaseweb HK，官网暂未公开定价）白天与 22:01 晚高峰双时段实测：GB6 1685/3024、香港 ~8.8G / 新加坡 3G 国际大口与华南/华东移动 CMI 直连 14–35ms；但电信绕美 ~300ms、联通 202–258ms、不支持 GPT/Claude 且 CF 晚高峰 96/100。",
+      "focus": [
+        "香港样机未定价",
+        "移动 14–35ms",
+        "亚太 10G 级大口"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/nordvacloud-hk-2c2g-review/"
+    },
+    {
+      "title": "BageVM 洛杉矶 LA2 TINY（$14.69/年）测评",
+      "desc": "记录洛杉矶 1C Ryzen 9950X / 1G DDR5 / 20G NVMe / 1G 口（老款 $14.69/年 5TB，常规 $2.99/月 4TB）昼夜双时段与真人登录实测：单核 5578、4K 123k IOPS、GPT/Claude/Gemini 实测出图零降智且 Netflix DNS 实播可用；但普通国际线晚高峰联通飙至 380–435ms、上海丢包 50%，更适合配合中转作美西落地。",
+      "focus": [
+        "$14.69/年 9950X",
+        "AI/NF 真人实测",
+        "08:00/20:00 对比"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/bagevm-la2-tiny-review/"
+    },
     {
       "title": "NordvaCloud 法兰克福 Small VPS 测评",
       "desc": "记录德国法兰克福 1C6G / 40G NVMe / 5TB（€4.42/月，当前缺货）08:00 白天与 20:00 晚高峰双时段实测：6G 无超售内存、高速 NVMe 与欧洲 ~800M 稳跑，GPT / Gemini / YouTube 直开；但单核实测 2.25GHz / GB6 855 低于标称，移动晚高峰飙至 405ms、电信丢包 12%–30% 且 CF 92/100。",
