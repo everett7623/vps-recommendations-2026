@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-16",
+  "version": "2026-12-17",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "19",
+      "value": "20",
       "label": "篇实测测评"
     },
     {
@@ -1405,6 +1405,16 @@
     }
   ],
   "reviewTracks": [
+    {
+      "title": "YxVM 香港 Eco Basic（$3/月老套餐）测评",
+      "desc": "记录香港 1C Xeon 8259CL / 768M / 5G / 1TB 双栈（老款 $3/月，现售 Eco Standard $5/月起，AS49304）13:13 白天与 22:43 晚高峰双时段实测：香港 ~7.1G / 新加坡 857M 国际大口零衰减、移动回程 58–80ms 且 NF/D+/Gemini 通；但 5G 盘限速 101 MB/s、晚高峰大陆丢包 25%–100% 且 CF 94/100。",
+      "focus": [
+        "$3/月老款 · 现售$5起",
+        "移动 58–80ms",
+        "国际大口子"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/yxvm-hk-eco-basic-review/"
+    },
     {
       "title": "NordvaCloud 香港 2C2G 样机 VPS 测评",
       "desc": "记录香港 2C AMD EPYC / 2G / 40G NVMe（AS133752 Leaseweb HK，官网暂未公开定价）白天与 22:01 晚高峰双时段实测：GB6 1685/3024、香港 ~8.8G / 新加坡 3G 国际大口与华南/华东移动 CMI 直连 14–35ms；但电信绕美 ~300ms、联通 202–258ms、不支持 GPT/Claude 且 CF 晚高峰 96/100。",

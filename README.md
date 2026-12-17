@@ -7,7 +7,7 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-16）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-17）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -252,6 +252,7 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| YxVM 香港 Eco Basic（$3/月老套餐）测评 | $3/月老款 · 现售$5起 / 移动 58–80ms / 国际大口子 | [查看测评](https://www.vpsknow.com/reviews/vps/yxvm-hk-eco-basic-review/) |
 | NordvaCloud 香港 2C2G 样机 VPS 测评 | 香港样机未定价 / 移动 14–35ms / 亚太 10G 级大口 | [查看测评](https://www.vpsknow.com/reviews/vps/nordvacloud-hk-2c2g-review/) |
 | BageVM 洛杉矶 LA2 TINY（$14.69/年）测评 | $14.69/年 9950X / AI/NF 真人实测 / 08:00/20:00 对比 | [查看测评](https://www.vpsknow.com/reviews/vps/bagevm-la2-tiny-review/) |
 | NordvaCloud 法兰克福 Small VPS 测评 | €4.42/月 6G 内存 / 08:00/20:00 对比 / 当前缺货 | [查看测评](https://www.vpsknow.com/reviews/vps/nordvacloud-de-small-review/) |
