@@ -7,7 +7,7 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-17）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-18）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -67,7 +67,7 @@
 | **Racknerd** | 美国多机房 / 低价年付 / KVM | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/) | [官网直达](https://go.uukk.de/racknerd) |
 | **SpartanHost** | CUVIP 4837 线路，高防稳定建站 | 4837 | — | [官网直达](https://go.uukk.de/spartan) |
 | **Evoxt** | 马来西亚/香港/日本，亚洲低价高性价比 | 亚洲 | — | [官网直达](https://go.uukk.de/evoxt) |
-| **VMISS** | 洛杉矶 CN2GIA / 轻量建站 / 回程证据 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/) | [官网直达](https://go.uukk.de/vmiss) |
+| **VMISS** | 洛杉矶 TRI 三网优化 / CN2GIA / 香港国际三机双时段实测 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-tri-basic-review/) | [官网直达](https://go.uukk.de/vmiss) |
 
 ---
 
@@ -252,6 +252,9 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| VMISS 洛杉矶 CN2 GIA（US.LA.CN2.Basic）6 个月复测 | 6 个月复测 / 原生美 IP + CN2 / 磁盘性能回落 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/) |
+| VMISS 洛杉矶三网优化 US.LA.TRI.Basic 测评 | 晚高峰 0% 丢包 / 9929 / CMIN2 / EPYC + AI 全通 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-tri-basic-review/) |
+| VMISS 香港国际线路 CN.HK.INTL.Basic 测评 | $30 CAD/年有货 / 500M 国际口 / 稳跑 182 天 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-cn-hk-intl-basic-review/) |
 | YxVM 香港 Eco Basic（$3/月老套餐）测评 | $3/月老款 · 现售$5起 / 移动 58–80ms / 国际大口子 | [查看测评](https://www.vpsknow.com/reviews/vps/yxvm-hk-eco-basic-review/) |
 | NordvaCloud 香港 2C2G 样机 VPS 测评 | 香港样机未定价 / 移动 14–35ms / 亚太 10G 级大口 | [查看测评](https://www.vpsknow.com/reviews/vps/nordvacloud-hk-2c2g-review/) |
 | BageVM 洛杉矶 LA2 TINY（$14.69/年）测评 | $14.69/年 9950X / AI/NF 真人实测 / 08:00/20:00 对比 | [查看测评](https://www.vpsknow.com/reviews/vps/bagevm-la2-tiny-review/) |
@@ -267,7 +270,6 @@
 | DMIT 亚洲优化 VPS 测评 | 三网回程 / 晚高峰 / 建站体验 | [查看测评](https://www.vpsknow.com/reviews/vps/dmit-vps-review/) |
 | 搬瓦工低价老套餐测评 | 续费价格 / 老套餐价值 / 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/) |
 | VMRACK 洛杉矶三网精品测评 | 三网回程 / IP 质量 / 晚高峰待补 | [查看测评](https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/) |
-| VMISS 洛杉矶 CN2 轻量测评 | CN2GIA 回程 / 轻量用途 / 价格待补 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/) |
 | LisaHost 双 ISP 住宅 IP VPS 测评 | 双 ISP 住宅 IP / AI 固定出口 / 9929 / CMIN2 | [查看测评](https://www.vpsknow.com/reviews/vps/lisahost-us-9929-dual-isp-residential-vps-lite-review/) |
 | RackNerd 低价年付 VPS 测评 | 年付价格 / 练手用途 / 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/) |
 | Hetzner 欧洲性价比 VPS 测评 | 欧洲建站 / 2C4G 配置 / CX22 已停开 | [查看测评](https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/) |

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-17",
+  "version": "2026-12-18",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "20",
+      "value": "22",
       "label": "篇实测测评"
     },
     {
@@ -95,9 +95,9 @@
     {
       "name": "VMISS",
       "url": "https://go.uukk.de/vmiss",
-      "desc": "洛杉矶 CN2GIA / 轻量建站 / 回程证据",
+      "desc": "洛杉矶 TRI 三网优化 / CN2GIA / 香港国际三机双时段实测",
       "badge": "已实测",
-      "reviewUrl": "https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/"
+      "reviewUrl": "https://www.vpsknow.com/reviews/vps/vmiss-us-la-tri-basic-review/"
     }
   ],
   "residential": [
@@ -1406,6 +1406,36 @@
   ],
   "reviewTracks": [
     {
+      "title": "VMISS 洛杉矶 CN2 GIA（US.LA.CN2.Basic）6 个月复测",
+      "desc": "记录洛杉矶 1C Broadwell / 1G / 10G / 200M·300G 纯 IPv4（官网 $6 CAD/月起当前缺货，AS979）半年双时段复测：稳跑 183 天、CN2 仍在、原生美 IP 稳开 GPT/Claude/Gemini 与晚高峰 YT 4K（41.8M）；但磁盘 4K 跌至 3.7k IOPS、晚高峰腾讯系局部丢包。",
+      "focus": [
+        "6 个月复测",
+        "原生美 IP + CN2",
+        "磁盘性能回落"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/"
+    },
+    {
+      "title": "VMISS 洛杉矶三网优化 US.LA.TRI.Basic 测评",
+      "desc": "记录洛杉矶 1C EPYC-Milan / 1G / 10G NVMe / 200M·500G 双栈（AS1054，年付 $40 CAD 样机，官网 $8 CAD/月起当前缺货）昼夜双时段实测：联通 9929 + 移动 CMIN2 晚高峰延迟仅差 ±2ms、ping.pe 13 个大陆节点全线 0% 丢包、IP.SB 85 分、CF 49/100 且 GPT/Claude/Gemini 全直开。",
+      "focus": [
+        "晚高峰 0% 丢包",
+        "9929 / CMIN2",
+        "EPYC + AI 全通"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/vmiss-us-la-tri-basic-review/"
+    },
+    {
+      "title": "VMISS 香港国际线路 CN.HK.INTL.Basic 测评",
+      "desc": "记录香港 1C Skylake / 1G / 10G SSD / 500Mbps·1TB 双栈（官网 $30 CAD/年有货，AS967）13:22 白天与 20:25 晚高峰双时段实测：稳跑 182 天、SSD 4K 68.8k IOPS、晚高峰香港 Speedtest 370/207M 且 IPv6 新加坡下行 5.2G；但无大陆优化致电信绕路、晚高峰粤联通飙 560ms、双栈港/加分歧且不支持 GPT/Claude。",
+      "focus": [
+        "$30 CAD/年有货",
+        "500M 国际口",
+        "稳跑 182 天"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/vmiss-cn-hk-intl-basic-review/"
+    },
+    {
       "title": "YxVM 香港 Eco Basic（$3/月老套餐）测评",
       "desc": "记录香港 1C Xeon 8259CL / 768M / 5G / 1TB 双栈（老款 $3/月，现售 Eco Standard $5/月起，AS49304）13:13 白天与 22:43 晚高峰双时段实测：香港 ~7.1G / 新加坡 857M 国际大口零衰减、移动回程 58–80ms 且 NF/D+/Gemini 通；但 5G 盘限速 101 MB/s、晚高峰大陆丢包 25%–100% 且 CF 94/100。",
       "focus": [
@@ -1554,16 +1584,6 @@
         "晚高峰待补"
       ],
       "href": "https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/"
-    },
-    {
-      "title": "VMISS 洛杉矶 CN2 轻量测评",
-      "desc": "记录 VMISS US.LA.CN2.Basic 的 1C1G、300GB 流量和 200Mbps CN2 首轮证据，重点看 CN2GIA 回程、IP 风险和后续晚高峰。",
-      "focus": [
-        "CN2GIA 回程",
-        "轻量用途",
-        "价格待补"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/"
     },
     {
       "title": "LisaHost 双 ISP 住宅 IP VPS 测评",
