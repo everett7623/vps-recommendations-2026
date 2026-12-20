@@ -7,7 +7,7 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-19）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-20）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -64,7 +64,7 @@
 | **Bytevirt** | 东京 AS2497 IIJ ISP / 日本固定出口 / 普通回程 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/bytevirt-vps-512-kvm-isp-jp-review/) | [官网直达](https://go.uukk.de/bytevirt) |
 | **华纳云** | 香港/日本优化线路 / 大带宽 DDoS 防护 / 建站 | 高防建站 | — | [官网直达](https://go.uukk.de/hncloud) |
 | **V.PS** | 东京、香港、圣何塞等多地区线路 | 待实测 | — | [官网直达](https://go.uukk.de/vps) |
-| **Racknerd** | 美国多机房 / 低价年付 / KVM | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/) | [官网直达](https://go.uukk.de/racknerd) |
+| **Racknerd** | 黑五 2GB KVM $14/年 / 6 个月双时段复测 / 25 端口开放与普通回程 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/) | [官网直达](https://go.uukk.de/racknerd) |
 | **SpartanHost** | CUVIP 4837 线路，高防稳定建站 | 4837 | — | [官网直达](https://go.uukk.de/spartan) |
 | **Evoxt** | 吉隆坡 VM-0.5 / 4.29GHz EPYC / 联通 9929 + 移动 CMI 双时段实测 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/evoxt-kl-my-vm05-review/) | [官网直达](https://go.uukk.de/evoxt) |
 | **VMISS** | 洛杉矶 TRI 三网优化 / CN2GIA / 香港国际三机双时段实测 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-tri-basic-review/) | [官网直达](https://go.uukk.de/vmiss) |
@@ -215,7 +215,7 @@
 | 服务商 | 地区 | 特点 | 参考价格 | 购买 |
 |---|---|---|---|---|
 | **Hosthatch** | 香港/日本/新加坡/韩国/美国/英国/荷兰/澳大利亚等12国 | 大硬盘 / 多地区 / 性价比高 | $15-100/年 | [官网直达](https://go.uukk.de/hosthatch) |
-| **BuyVM** | 美国/卢森堡 | 大硬盘块存储 / 不限流 / 抗投诉 | $2-15/月 | [官网直达](https://go.uukk.de/buyvm) |
+| **BuyVM** | 美国/卢森堡 | 大硬盘块存储 / 不限流 / 抗投诉（LV 512M 已实测） | $2-15/月 | [官网直达](https://go.uukk.de/buyvm) |
 | **Servarica** | 加拿大 | 大硬盘存储 / 不限流量 | $5-60/月 | [官网直达](https://clients.servarica.com/) |
 | **EthernetServers** | 美国/德国/英国 | 高防 DDoS / 大带宽 | $3-50/月 | [官网直达](https://go.uukk.de/ethernetservers) |
 | **Ultra.cc** | 新加坡/荷兰/加拿大 | Seedbox 标杆 / NVMe / 应用多 | €5-30/月 | [官网直达](https://go.uukk.de/ultra) |
@@ -252,6 +252,8 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| RackNerd 洛杉矶 2GB KVM（$14/年老款）6 个月复测 | 6 个月复测 · $14/年 / 25 端口开放 / 20TB / Cogent 晚高峰丢包 | [查看测评](https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/) |
+| BuyVM 拉斯维加斯 RYZEN KVM 512M（SLICE 512）测评 | $24/年 · 续费$30 / 不限流 / 5.26G NVMe / HE 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/buyvm-lv-ryzen-512m-review/) |
 | Evoxt 马来西亚吉隆坡 VM-0.5（优质网络+）测评 | $3.49/月 · EPYC 5411 / 联通 9929 / 0% 丢包 / 512M/250G 轻量边界 | [查看测评](https://www.vpsknow.com/reviews/vps/evoxt-kl-my-vm05-review/) |
 | Yinnet 荫云新加坡 VPS ②（双原生国际线）测评 | $16/月有货 · 1Gbps·4TB / 新加坡双原生 / 东南亚昼夜专项 | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-sg-vps2-review/) |
 | VMISS 洛杉矶 CN2 GIA（US.LA.CN2.Basic）6 个月复测 | 6 个月复测 / 原生美 IP + CN2 / 磁盘性能回落 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/) |
@@ -273,7 +275,6 @@
 | 搬瓦工低价老套餐测评 | 续费价格 / 老套餐价值 / 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/) |
 | VMRACK 洛杉矶三网精品测评 | 三网回程 / IP 质量 / 晚高峰待补 | [查看测评](https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/) |
 | LisaHost 双 ISP 住宅 IP VPS 测评 | 双 ISP 住宅 IP / AI 固定出口 / 9929 / CMIN2 | [查看测评](https://www.vpsknow.com/reviews/vps/lisahost-us-9929-dual-isp-residential-vps-lite-review/) |
-| RackNerd 低价年付 VPS 测评 | 年付价格 / 练手用途 / 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/) |
 | Hetzner 欧洲性价比 VPS 测评 | 欧洲建站 / 2C4G 配置 / CX22 已停开 | [查看测评](https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/) |
 
 ---

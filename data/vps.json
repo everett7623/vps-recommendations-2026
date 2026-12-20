@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19",
+  "version": "2026-12-20",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "24",
+      "value": "25",
       "label": "篇实测测评"
     },
     {
@@ -76,7 +76,7 @@
     {
       "name": "Racknerd",
       "url": "https://go.uukk.de/racknerd",
-      "desc": "美国多机房 / 低价年付 / KVM",
+      "desc": "黑五 2GB KVM $14/年 / 6 个月双时段复测 / 25 端口开放与普通回程",
       "badge": "已实测",
       "reviewUrl": "https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/"
     },
@@ -1168,7 +1168,7 @@
         "name": "BuyVM",
         "url": "https://go.uukk.de/buyvm",
         "regionText": "美国/卢森堡",
-        "feature": "大硬盘块存储 / 不限流 / 抗投诉",
+        "feature": "大硬盘块存储 / 不限流 / 抗投诉（LV 512M 已实测）",
         "price": "$2-15/月",
         "codes": [
           "us",
@@ -1407,6 +1407,26 @@
   ],
   "reviewTracks": [
     {
+      "title": "RackNerd 洛杉矶 2GB KVM（$14/年老款）6 个月复测",
+      "desc": "保留 2026-06 首测 4 图并补齐 2026-12-18 昼夜双时段、YABS 与 24 站真 Chrome 复验（官网常规 2G $35.99/年，AS36352）：升级 Debian 13 稳跑 62 天、硬件零缩水（GB6 452/814、SSD 34.2k IOPS）、IPv4 25 端口仍开放且 GPT/Claude/Gemini 昼夜全通；但 Cogent 普通回程晚高峰 6/13 大陆节点丢包 25%–50%。",
+      "focus": [
+        "6 个月复测 · $14/年",
+        "25 端口开放 / 20TB",
+        "Cogent 晚高峰丢包"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/"
+    },
+    {
+      "title": "BuyVM 拉斯维加斯 RYZEN KVM 512M（SLICE 512）测评",
+      "desc": "记录拉斯维加斯 1C Ryzen 9 3900X / 512M / 10G NVMe / 不限流量纯 IPv4（官网 $24/年、实测续费 $30/年，AS53667）昼夜双时段实测：NVMe 4K 148.4k IOPS / 512K 5.26 GB/s、开放嵌套虚拟化、北美大口充裕且 GPT/Claude/Gemini 昼夜直开；但全走 HE 普通回程、晚高峰重庆丢包 50%、仅 457 MiB 内存且传统风控偏高。",
+      "focus": [
+        "$24/年 · 续费$30",
+        "不限流 / 5.26G NVMe",
+        "HE 普通回程"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/buyvm-lv-ryzen-512m-review/"
+    },
+    {
       "title": "Evoxt 马来西亚吉隆坡 VM-0.5（优质网络+）测评",
       "desc": "记录吉隆坡 1C EPYC-Genoa 4.29GHz / 512M / 5G NVMe / 1Gbps·250G（官网 $3.49/月·年缴 $37.69 Low Stock，AS149440）昼夜双时段实测：单核 5411、稳跑 59 天、联通 AS9929 + 移动 CMI + 电信 163 晚高峰零抖动且 12/13 大陆节点 0% 丢包；同时披露 512M/5G/250G 极小规格、IPv4 MY/SG 分歧与晚高峰 CF 96/100 拦 Claude。",
       "focus": [
@@ -1615,16 +1635,6 @@
         "9929 / CMIN2"
       ],
       "href": "https://www.vpsknow.com/reviews/vps/lisahost-us-9929-dual-isp-residential-vps-lite-review/"
-    },
-    {
-      "title": "RackNerd 低价年付 VPS 测评",
-      "desc": "记录 RackNerd Flash Sale 2GB KVM 这类黑五老促销，重点看低价续费、硬件底子、普通回程和是否适合练手备用。",
-      "focus": [
-        "年付价格",
-        "练手用途",
-        "普通回程"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/"
     },
     {
       "title": "Hetzner 欧洲性价比 VPS 测评",
