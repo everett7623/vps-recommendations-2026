@@ -7,7 +7,7 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-20）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-21）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -252,10 +252,11 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| ServerHost 纽约水牛城 8GB Linux VPS（$42.99/年）测评 | $42.99/年 · 4C8G / 不限流 / 25 端口通 / 美东普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/serverhost-buffalo-8g-review/) |
 | RackNerd 洛杉矶 2GB KVM（$14/年老款）6 个月复测 | 6 个月复测 · $14/年 / 25 端口开放 / 20TB / Cogent 晚高峰丢包 | [查看测评](https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/) |
 | BuyVM 拉斯维加斯 RYZEN KVM 512M（SLICE 512）测评 | $24/年 · 续费$30 / 不限流 / 5.26G NVMe / HE 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/buyvm-lv-ryzen-512m-review/) |
 | Evoxt 马来西亚吉隆坡 VM-0.5（优质网络+）测评 | $3.49/月 · EPYC 5411 / 联通 9929 / 0% 丢包 / 512M/250G 轻量边界 | [查看测评](https://www.vpsknow.com/reviews/vps/evoxt-kl-my-vm05-review/) |
-| Yinnet 荫云新加坡 VPS ②（双原生国际线）测评 | $16/月有货 · 1Gbps·4TB / 新加坡双原生 / 东南亚昼夜专项 | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-sg-vps2-review/) |
+| Yinnet 荫云新加坡 VPS ②（双原生国际线）测评 | $16/月起 · 1Gbps·4TB / 新加坡双原生 / 东南亚昼夜专项 | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-sg-vps2-review/) |
 | VMISS 洛杉矶 CN2 GIA（US.LA.CN2.Basic）6 个月复测 | 6 个月复测 / 原生美 IP + CN2 / 磁盘性能回落 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/) |
 | VMISS 洛杉矶三网优化 US.LA.TRI.Basic 测评 | 晚高峰 0% 丢包 / 9929 / CMIN2 / EPYC + AI 全通 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-us-la-tri-basic-review/) |
 | VMISS 香港国际线路 CN.HK.INTL.Basic 测评 | $30 CAD/年有货 / 500M 国际口 / 稳跑 182 天 | [查看测评](https://www.vpsknow.com/reviews/vps/vmiss-cn-hk-intl-basic-review/) |

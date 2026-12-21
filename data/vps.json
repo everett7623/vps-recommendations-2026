@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20",
+  "version": "2026-12-21",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "25",
+      "value": "26",
       "label": "篇实测测评"
     },
     {
@@ -1407,6 +1407,16 @@
   ],
   "reviewTracks": [
     {
+      "title": "ServerHost 纽约水牛城 8GB Linux VPS（$42.99/年）测评",
+      "desc": "记录水牛城 4C Xeon E5-2660 v2 / 8G / 120G NVMe / 不限流量纯 IPv4（优惠码 CM8GBLX 循环 $42.99/年，原价 $288/年，AS36352）昼夜双时段实测：Steal 0%、开放嵌套虚拟化、25 端口 10 大邮局可通、美欧不限流大口稳（纽约 478M / 洛杉矶 448M）；但三网走 AS1299/174 普通回程晚高峰 5/13 大陆测点丢包且 CF 96–98/100 拦 Claude。",
+      "focus": [
+        "$42.99/年 · 4C8G",
+        "不限流 / 25 端口通",
+        "美东普通回程"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/serverhost-buffalo-8g-review/"
+    },
+    {
       "title": "RackNerd 洛杉矶 2GB KVM（$14/年老款）6 个月复测",
       "desc": "保留 2026-06 首测 4 图并补齐 2026-12-18 昼夜双时段、YABS 与 24 站真 Chrome 复验（官网常规 2G $35.99/年，AS36352）：升级 Debian 13 稳跑 62 天、硬件零缩水（GB6 452/814、SSD 34.2k IOPS）、IPv4 25 端口仍开放且 GPT/Claude/Gemini 昼夜全通；但 Cogent 普通回程晚高峰 6/13 大陆节点丢包 25%–50%。",
       "focus": [
@@ -1438,9 +1448,9 @@
     },
     {
       "title": "Yinnet 荫云新加坡 VPS ②（双原生国际线）测评",
-      "desc": "记录新加坡 2C Xeon 8269CY / 2G / 20G / 1Gbps·4TB 双原生（官网 $16/月有货、实测 $14/月，AS154690）双时段与 35 目标东南亚专项实测：千兆国际口充裕、IP.SB 89 分、移动 50–82ms 零抖动且东南亚云厂全 0% 丢包；但 4K 磁盘限速 2.0k IOPS、电信联通绕行、大马 TM 晚高峰飙至 84ms 且 CF 96/100 拦 Claude。",
+      "desc": "记录新加坡 2C Xeon 8269CY / 2G / 20G / 1Gbps·4TB 双原生（本次测试机由 YINNET 免费提供一个月，官网常规月付价 16 美元起，AS154690）双时段与 35 目标东南亚专项实测：千兆国际口充裕、IP.SB 89 分、移动 50–82ms 零抖动且东南亚云厂全 0% 丢包；但 4K 磁盘限速 2.0k IOPS、电信联通绕行、大马 TM 晚高峰飙至 84ms 且 CF 96/100 拦 Claude。",
       "focus": [
-        "$16/月有货 · 1Gbps·4TB",
+        "$16/月起 · 1Gbps·4TB",
         "新加坡双原生",
         "东南亚昼夜专项"
       ],
