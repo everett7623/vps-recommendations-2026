@@ -7,7 +7,7 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-21）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-22）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -56,9 +56,9 @@
 
 | 服务商 | 线路与机房特点 | 状态 | 测评 | 购买 |
 |---|---|---|---|---|
-| **DMIT** | LAX Eyeball / 低价年付 / 轻量用途 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/dmit-vps-review/) | [官网直达](https://go.uukk.de/dmit) |
+| **DMIT** | LAX Eyeball $39.9/年 / 6 个月双时段复测 / 晚高峰 9929·CMIN2 零丢包 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/dmit-vps-review/) | [官网直达](https://go.uukk.de/dmit) |
 | **BandwagonHost** | 10G KVM PROMO / 存量老套餐 / 普通线路 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/) | [官网直达](https://go.uukk.de/bwg) |
-| **LightLayer** | 香港、日本 BGP 直连 / 原生 IP / 流媒体 | 待实测 | — | [官网直达](https://go.uukk.de/lightlayer) |
+| **LightLayer** | 圣何塞优化网络 SJ-VP04-L / 电信 CN2·移动 CMIN2 稳 / 联通晚切 TATA | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/lightlayer-sj-vp04-l-review/) | [官网直达](https://go.uukk.de/lightlayer) |
 | **VMRack** | 洛杉矶 1C2G Base / 三网优化 / 晚高峰观察 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/) | [官网直达](https://go.uukk.de/vmrack) |
 | **干杯CLOUD** | 加州 AT&T 家宽 / AI 与流媒体首测 / 禁建站不退款 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/ganbei-cloud-us-residential-vps-review/) | [官网直达](https://go.uukk.de/ganbei) |
 | **Bytevirt** | 东京 AS2497 IIJ ISP / 日本固定出口 / 普通回程 | 已实测 | [查看测评](https://www.vpsknow.com/reviews/vps/bytevirt-vps-512-kvm-isp-jp-review/) | [官网直达](https://go.uukk.de/bytevirt) |
@@ -252,6 +252,9 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| Ravnix 亚特兰大 Legacy EPYC 1GB（$12/年）测评 | $12/年 · 100k NVMe / human 93.65% / IP.SB 85 / 美东纯净落地 | [查看测评](https://www.vpsknow.com/reviews/vps/ravnix-atl-1gb-epyc-review/) |
+| DesiVPS 圣何塞 1GB KVM（$18.99/年不限流）测评 | $18.99/年 · 不限流 / 双栈 / 25G 真 SSD / AI+YT 4K 全通 | [查看测评](https://www.vpsknow.com/reviews/vps/desivps-sj-1gb-kvm-review/) |
+| LayerOne 坦帕 gc.nano（LET $15.12/年）测评 | $15.12/年 · 2G 内存 / 2.3G 美欧大口 / 25 口 / AI 全直开 / 4K 限速 | [查看测评](https://www.vpsknow.com/reviews/vps/layerone-tampa-gc-nano-review/) |
 | ServerHost 纽约水牛城 8GB Linux VPS（$42.99/年）测评 | $42.99/年 · 4C8G / 不限流 / 25 端口通 / 美东普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/serverhost-buffalo-8g-review/) |
 | RackNerd 洛杉矶 2GB KVM（$14/年老款）6 个月复测 | 6 个月复测 · $14/年 / 25 端口开放 / 20TB / Cogent 晚高峰丢包 | [查看测评](https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/) |
 | BuyVM 拉斯维加斯 RYZEN KVM 512M（SLICE 512）测评 | $24/年 · 续费$30 / 不限流 / 5.26G NVMe / HE 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/buyvm-lv-ryzen-512m-review/) |
@@ -272,7 +275,8 @@
 | 干杯cloud 家宽 VPS 测评 | AT&T 住宅出口 / IP 质量 / AI / 流媒体解锁 | [查看测评](https://www.vpsknow.com/reviews/vps/ganbei-cloud-us-residential-vps-review/) |
 | SadIDC 洛杉矶 4837 VPS 测评 | 三网 AS4837 / ¥18.88/月 / AI 环境风险 | [查看测评](https://www.vpsknow.com/reviews/vps/sadidc-los-4837-lv1-review/) |
 | Bytevirt 日本 ISP VPS 测评 | AS2497 IIJ / 日本 ISP 出口 / 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/bytevirt-vps-512-kvm-isp-jp-review/) |
-| DMIT 亚洲优化 VPS 测评 | 三网回程 / 晚高峰 / 建站体验 | [查看测评](https://www.vpsknow.com/reviews/vps/dmit-vps-review/) |
+| Lightlayer 圣何塞 SJ-VP04-L（优化网络）测评 | 电信 CN2 GIA / 移动 CMIN2 / 联通晚高峰绕路 | [查看测评](https://www.vpsknow.com/reviews/vps/lightlayer-sj-vp04-l-review/) |
+| DMIT LAX.AN4.EB.WEE（$39.90/年）6 个月复测 | 晚高峰 0% 丢包 / 9929 / CMIN2 / 142 天稳跑 | [查看测评](https://www.vpsknow.com/reviews/vps/dmit-vps-review/) |
 | 搬瓦工低价老套餐测评 | 续费价格 / 老套餐价值 / 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/) |
 | VMRACK 洛杉矶三网精品测评 | 三网回程 / IP 质量 / 晚高峰待补 | [查看测评](https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/) |
 | LisaHost 双 ISP 住宅 IP VPS 测评 | 双 ISP 住宅 IP / AI 固定出口 / 9929 / CMIN2 | [查看测评](https://www.vpsknow.com/reviews/vps/lisahost-us-9929-dual-isp-residential-vps-lite-review/) |

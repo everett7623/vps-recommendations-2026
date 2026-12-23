@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21",
+  "version": "2026-12-22",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "26",
+      "value": "30",
       "label": "篇实测测评"
     },
     {
@@ -23,7 +23,7 @@
     {
       "name": "DMIT",
       "url": "https://go.uukk.de/dmit",
-      "desc": "LAX Eyeball / 低价年付 / 轻量用途",
+      "desc": "LAX Eyeball $39.9/年 / 6 个月双时段复测 / 晚高峰 9929·CMIN2 零丢包",
       "badge": "已实测",
       "reviewUrl": "https://www.vpsknow.com/reviews/vps/dmit-vps-review/"
     },
@@ -37,8 +37,9 @@
     {
       "name": "LightLayer",
       "url": "https://go.uukk.de/lightlayer",
-      "desc": "香港、日本 BGP 直连 / 原生 IP / 流媒体",
-      "badge": "待实测"
+      "desc": "圣何塞优化网络 SJ-VP04-L / 电信 CN2·移动 CMIN2 稳 / 联通晚切 TATA",
+      "badge": "已实测",
+      "reviewUrl": "https://www.vpsknow.com/reviews/vps/lightlayer-sj-vp04-l-review/"
     },
     {
       "name": "VMRack",
@@ -1407,6 +1408,36 @@
   ],
   "reviewTracks": [
     {
+      "title": "Ravnix 亚特兰大 Legacy EPYC 1GB（$12/年）测评",
+      "desc": "记录亚特兰大 1C EPYC 7702 / 1G / 10G NVMe / 2TB / /56 双栈（LET $12/年，正价 2G $23/年，AS401486）昼夜双时段实测：4K 100.4k IOPS NVMe、human 93.65%、IP.SB 85 全 11 项绿标且 AI/YT 4K 昼夜全通；但美东 Arelion 普通线晚高峰 4/13 丢包、10G 盘紧凑且 25 端口阻断。",
+      "focus": [
+        "$12/年 · 100k NVMe",
+        "human 93.65% / IP.SB 85",
+        "美东纯净落地"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/ravnix-atl-1gb-epyc-review/"
+    },
+    {
+      "title": "DesiVPS 圣何塞 1GB KVM（$18.99/年不限流）测评",
+      "desc": "记录圣何塞 1C E5-2690 v4 / 1G / 25G SSD / 不限流双栈（活动 $18.99/年，常规 $20/年 2TB，AS133619）昼夜双时段实测：真 SSD 17.8k IOPS、洛杉矶 3.11 Gbps、IP.SB 81 且 GPT/Claude/Gemini 与 YT 4K（28.8–41.8M）全通；但普通回程晚高峰联通 228–254ms、3/13 丢包且广播 IP 漂移。",
+      "focus": [
+        "$18.99/年 · 不限流",
+        "双栈 / 25G 真 SSD",
+        "AI+YT 4K 全通"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/desivps-sj-1gb-kvm-review/"
+    },
+    {
+      "title": "LayerOne 坦帕 gc.nano（LET $15.12/年）测评",
+      "desc": "记录坦帕 1C Xeon Gold 5218 / 2G / 20G / 2.92TB 纯 IPv4（LET 活动款 $15.12/年，官网同 2G 档正价年付 $50.40/年，AS31916）昼夜双时段实测：2.3 Gbps 级美欧大口、原生美区 7 大解锁、25 端口可用且 GPT/Claude/Gemini 昼夜全开；但 4K 盘限速 2k IOPS、晚高峰 5/13 大陆节点丢包且风控分歧显著。",
+      "focus": [
+        "$15.12/年 · 2G 内存",
+        "2.3G 美欧大口 / 25 口",
+        "AI 全直开 / 4K 限速"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/layerone-tampa-gc-nano-review/"
+    },
+    {
       "title": "ServerHost 纽约水牛城 8GB Linux VPS（$42.99/年）测评",
       "desc": "记录水牛城 4C Xeon E5-2660 v2 / 8G / 120G NVMe / 不限流量纯 IPv4（优惠码 CM8GBLX 循环 $42.99/年，原价 $288/年，AS36352）昼夜双时段实测：Steal 0%、开放嵌套虚拟化、25 端口 10 大邮局可通、美欧不限流大口稳（纽约 478M / 洛杉矶 448M）；但三网走 AS1299/174 普通回程晚高峰 5/13 大陆测点丢包且 CF 96–98/100 拦 Claude。",
       "focus": [
@@ -1607,12 +1638,22 @@
       "href": "https://www.vpsknow.com/reviews/vps/bytevirt-vps-512-kvm-isp-jp-review/"
     },
     {
-      "title": "DMIT 亚洲优化 VPS 测评",
-      "desc": "以 DMIT LAX Eyeball 首轮证据为入口，覆盖面向国内访问的 CN2 GIA、AS9929、CMIN2 和 BGP 线路判断。",
+      "title": "Lightlayer 圣何塞 SJ-VP04-L（优化网络）测评",
+      "desc": "记录圣何塞 1C1G / 50G SSD / 1TB（常规 $9.90/月、促销 $4.90/月）昼夜双时段实测：连续在线 152 天、电信 CN2 GIA 与移动 CMIN2 晚高峰 0% 丢包；同时披露联通晚高峰切 TATA 308–401ms、4K 限速 1.8k IOPS、GEO 漂移 [SC] 与 CF 95–97 拦 Claude。",
       "focus": [
-        "三网回程",
-        "晚高峰",
-        "建站体验"
+        "电信 CN2 GIA",
+        "移动 CMIN2",
+        "联通晚高峰绕路"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/lightlayer-sj-vp04-l-review/"
+    },
+    {
+      "title": "DMIT LAX.AN4.EB.WEE（$39.90/年）6 个月复测",
+      "desc": "记录洛杉矶 Eyeball 存量活动款半年双时段复测：连续在线 142 天、EPYC 9654 与 2.14 GB/s 磁盘零缩水，三网 9929/CMIN2 晚高峰 13/13 大陆测点 0% 丢包且 IPv4 7 大服务原生全解锁；同时披露 CF 93→97/100 拦 Claude 与 1C1G 轻量边界。",
+      "focus": [
+        "晚高峰 0% 丢包",
+        "9929 / CMIN2",
+        "142 天稳跑"
       ],
       "href": "https://www.vpsknow.com/reviews/vps/dmit-vps-review/"
     },
