@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22",
+  "version": "2026-12-24",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "30",
+      "value": "31",
       "label": "篇实测测评"
     },
     {
@@ -1407,6 +1407,16 @@
     }
   ],
   "reviewTracks": [
+    {
+      "title": "Yinnet 荫云日本双 ISP VPS ②（$14/月 IIJ）测评",
+      "desc": "记录东京 2C Xeon 6138 / 2G / 20G / 300Mbps·2TB 纯 IPv4（月付 $14，本次测试机由 YINNET 免费提供一个月，AS2497 IIJ）08:00 早间与 20:00 晚高峰双时段实测：原生四库家宽、IPPure 5% 极度纯净、IP.SB 88、CF 61/100 且移动晚高峰 67–70ms 稳；但电信晚高峰飙至 176–712ms、绕港 253ms、东京出向 769→180M 且 4K 盘限 6.2k IOPS。",
+      "focus": [
+        "$14/月 · 东京双 ISP",
+        "IPPure 5% / CF 61",
+        "08:00 vs 20:00 IIJ"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/yinnet-jp-vps2-review/"
+    },
     {
       "title": "Ravnix 亚特兰大 Legacy EPYC 1GB（$12/年）测评",
       "desc": "记录亚特兰大 1C EPYC 7702 / 1G / 10G NVMe / 2TB / /56 双栈（LET $12/年，正价 2G $23/年，AS401486）昼夜双时段实测：4K 100.4k IOPS NVMe、human 93.65%、IP.SB 85 全 11 项绿标且 AI/YT 4K 昼夜全通；但美东 Arelion 普通线晚高峰 4/13 丢包、10G 盘紧凑且 25 端口阻断。",

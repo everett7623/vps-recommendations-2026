@@ -7,7 +7,7 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-22）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-24）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -252,6 +252,7 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| Yinnet 荫云日本双 ISP VPS ②（$14/月 IIJ）测评 | $14/月 · 东京双 ISP / IPPure 5% / CF 61 / 08:00 vs 20:00 IIJ | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-jp-vps2-review/) |
 | Ravnix 亚特兰大 Legacy EPYC 1GB（$12/年）测评 | $12/年 · 100k NVMe / human 93.65% / IP.SB 85 / 美东纯净落地 | [查看测评](https://www.vpsknow.com/reviews/vps/ravnix-atl-1gb-epyc-review/) |
 | DesiVPS 圣何塞 1GB KVM（$18.99/年不限流）测评 | $18.99/年 · 不限流 / 双栈 / 25G 真 SSD / AI+YT 4K 全通 | [查看测评](https://www.vpsknow.com/reviews/vps/desivps-sj-1gb-kvm-review/) |
 | LayerOne 坦帕 gc.nano（LET $15.12/年）测评 | $15.12/年 · 2G 内存 / 2.3G 美欧大口 / 25 口 / AI 全直开 / 4K 限速 | [查看测评](https://www.vpsknow.com/reviews/vps/layerone-tampa-gc-nano-review/) |
