@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-24",
+  "version": "2026-12-26",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -7,7 +7,7 @@
       "label": "收录服务商"
     },
     {
-      "value": "31",
+      "value": "33",
       "label": "篇实测测评"
     },
     {
@@ -1010,7 +1010,7 @@
         "name": "ColoCrossing",
         "url": "https://go.uukk.de/ccs",
         "regionText": "美国/加拿大/爱尔兰",
-        "feature": "老牌机房 / 超低价促销",
+        "feature": "老牌自营机房 / 活动年付高性价比（LA $11.11/年已实测）",
         "price": "$10-50/年",
         "codes": [
           "us",
@@ -1408,6 +1408,26 @@
   ],
   "reviewTracks": [
     {
+      "title": "ColoCrossing 洛杉矶 1GB KVM（$11.11/年）测评",
+      "desc": "记录洛杉矶 1C E5-2683 v4 开放 VT-x / 1G+1G Swap / 实给 30G SSD / 20TB 纯 IPv4（活动 $11.11/年，官网常规 $3.95/月，AS36352）早晚双时段实测：0% Steal、4K 13.5k IOPS、洛杉矶 557–647M、6 库精准原生洛杉矶且 GPT/Gemini 直开；但全线 Cogent 普通回程晚高峰联通飙至 227–387ms、5/13 大陆节点丢包、25 端口不可达且 CF 95–96/100 拦 Claude。",
+      "focus": [
+        "$11.11/年 · 30G SSD",
+        "开放 VT-x / 20TB",
+        "Cogent 晚高峰丢包"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/ccs-la-11-11y-review/"
+    },
+    {
+      "title": "Yinnet 荫云香港双 ISP VPS ②（$14/月 HGC）测评",
+      "desc": "记录香港 2C Skylake / 2G+1G Swap / 20G / 300Mbps·2TB 双向纯 IPv4（月付 $14，本次测试机由 YINNET 免费提供，AS9304 HGC）下午与 20:00 晚高峰双时段实测：原生五库全家宽、IPPure 3% 极度纯净、Scamalytics 0 全项 No 且港/新/日 300M 国际互联稳；但封禁 80/443 端口、三网绕路（仅广州移动 68–81ms 佳）、CF 94/100 且不支持 Claude/ChatGPT。",
+      "focus": [
+        "$14/月 · 香港双 ISP",
+        "五库家宽 / IPPure 3%",
+        "禁 80/443 · 亚太稳"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/yinnet-hk-vps2-review/"
+    },
+    {
       "title": "Yinnet 荫云日本双 ISP VPS ②（$14/月 IIJ）测评",
       "desc": "记录东京 2C Xeon 6138 / 2G / 20G / 300Mbps·2TB 纯 IPv4（月付 $14，本次测试机由 YINNET 免费提供一个月，AS2497 IIJ）08:00 早间与 20:00 晚高峰双时段实测：原生四库家宽、IPPure 5% 极度纯净、IP.SB 88、CF 61/100 且移动晚高峰 67–70ms 稳；但电信晚高峰飙至 176–712ms、绕港 253ms、东京出向 769→180M 且 4K 盘限 6.2k IOPS。",
       "focus": [
@@ -1698,12 +1718,12 @@
       "href": "https://www.vpsknow.com/reviews/vps/lisahost-us-9929-dual-isp-residential-vps-lite-review/"
     },
     {
-      "title": "Hetzner 欧洲性价比 VPS 测评",
-      "desc": "记录 Hetzner CX22 德国 Falkenstein 存量云主机，重点看欧洲建站、Docker 开发机、机房 IP、国内普通回程和 CX22 停开后的替代型号风险。",
+      "title": "Hetzner 德国 CX22（€4.49/月存量）6 个月复测",
+      "desc": "保留 2026-06 首测 7 图并补齐 2026-12-25 昼夜双时段、YABS 与 24 站真 Chrome 复验（AS24940）：升级 Debian 13 带载 0% Steal、4K 37.8k IOPS / 1M 3.73 GB/s、欧洲 6.8–7.8 Gbps 10G 级大口、Scamalytics 降至 6 且 25 端口开放；但三网普通线晚高峰 3/13 大陆节点丢包 25%、CF 98/100 拦 Claude 且 CX22 已停开。",
       "focus": [
-        "欧洲建站",
-        "2C4G 配置",
-        "CX22 已停开"
+        "6 个月复测 · 欧洲 7G",
+        "3.73 GB/s 盘 / 25 口",
+        "CF 98/100 拦 Claude"
       ],
       "href": "https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/"
     }

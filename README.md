@@ -7,7 +7,7 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.vps-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
-> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-24）
+> **📌 本项目定位：** VPS 服务商推荐索引与筛选清单 | 收录 87 家服务商、8 个线路与用途分类 | 数据每日自动同步自 VPSKnow（数据版本 2026-12-26）
 > 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！
 >
 > 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)
@@ -172,7 +172,7 @@
 | **Servitro** | 德国（法兰克福） | 德国法兰克福低价 VPS | $2/月起 | [官网直达](https://go.uukk.de/servitro) |
 | **Realtoxmedia** | 德国（费尔贝特） | 大带宽 / 存储优化 / 媒体 | $3/月起 | [官网直达](https://go.uukk.de/realtoxmedia) |
 | **GreenCloudVPS** | 香港/日本/新加坡/美国/加拿大/英国/德国/荷兰/法国等12国 | 多机房 / 高性能 / 促销频繁 | $20-150/年 | [官网直达](https://go.uukk.de/greencloudvps) |
-| **ColoCrossing** | 美国/加拿大/爱尔兰 | 老牌机房 / 超低价促销 | $10-50/年 | [官网直达](https://go.uukk.de/ccs) |
+| **ColoCrossing** | 美国/加拿大/爱尔兰 | 老牌自营机房 / 活动年付高性价比（LA $11.11/年已实测） | $10-50/年 | [官网直达](https://go.uukk.de/ccs) |
 
 ---
 
@@ -252,6 +252,8 @@
 
 | 测评 | 关注点 | 链接 |
 |---|---|---|
+| ColoCrossing 洛杉矶 1GB KVM（$11.11/年）测评 | $11.11/年 · 30G SSD / 开放 VT-x / 20TB / Cogent 晚高峰丢包 | [查看测评](https://www.vpsknow.com/reviews/vps/ccs-la-11-11y-review/) |
+| Yinnet 荫云香港双 ISP VPS ②（$14/月 HGC）测评 | $14/月 · 香港双 ISP / 五库家宽 / IPPure 3% / 禁 80/443 · 亚太稳 | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-hk-vps2-review/) |
 | Yinnet 荫云日本双 ISP VPS ②（$14/月 IIJ）测评 | $14/月 · 东京双 ISP / IPPure 5% / CF 61 / 08:00 vs 20:00 IIJ | [查看测评](https://www.vpsknow.com/reviews/vps/yinnet-jp-vps2-review/) |
 | Ravnix 亚特兰大 Legacy EPYC 1GB（$12/年）测评 | $12/年 · 100k NVMe / human 93.65% / IP.SB 85 / 美东纯净落地 | [查看测评](https://www.vpsknow.com/reviews/vps/ravnix-atl-1gb-epyc-review/) |
 | DesiVPS 圣何塞 1GB KVM（$18.99/年不限流）测评 | $18.99/年 · 不限流 / 双栈 / 25G 真 SSD / AI+YT 4K 全通 | [查看测评](https://www.vpsknow.com/reviews/vps/desivps-sj-1gb-kvm-review/) |
@@ -281,7 +283,7 @@
 | 搬瓦工低价老套餐测评 | 续费价格 / 老套餐价值 / 普通回程 | [查看测评](https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/) |
 | VMRACK 洛杉矶三网精品测评 | 三网回程 / IP 质量 / 晚高峰待补 | [查看测评](https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/) |
 | LisaHost 双 ISP 住宅 IP VPS 测评 | 双 ISP 住宅 IP / AI 固定出口 / 9929 / CMIN2 | [查看测评](https://www.vpsknow.com/reviews/vps/lisahost-us-9929-dual-isp-residential-vps-lite-review/) |
-| Hetzner 欧洲性价比 VPS 测评 | 欧洲建站 / 2C4G 配置 / CX22 已停开 | [查看测评](https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/) |
+| Hetzner 德国 CX22（€4.49/月存量）6 个月复测 | 6 个月复测 · 欧洲 7G / 3.73 GB/s 盘 / 25 口 / CF 98/100 拦 Claude | [查看测评](https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/) |
 
 ---
 
