@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31",
+  "version": "2027-01-02",
   "source": "VPSKnow (https://www.vpsknow.com/vps-recommendations)",
   "stats": [
     {
@@ -15,7 +15,7 @@
       "label": "覆盖全球机房"
     },
     {
-      "value": "7",
+      "value": "8",
       "label": "线路与用途分类"
     }
   ],
@@ -1535,6 +1535,149 @@
   ],
   "reviewTracks": [
     {
+      "title": "rdp.monster 法国经典型 Basic（2C6G $8.99/月）测评",
+      "desc": "高性价比欧洲大内存与 AI API 实用节点（6 GB ECC 内存 $8.99/月续费同价、Steal 0.5%–1.49%、1 Gbps 国际口昼夜稳跑 726–927 Mbps、六库一致法国原生 IP 且 AI API 4/4 全直通、ChatGPT/Gemini/Grok/法区流媒体通；但 Xeon 算力入门 GB6 619–669、Scamalytics 80–100 致 Google 跳 /sorry 与 Claude 网页 403，且 20:30 真晚高峰国内联通上行由 67–97M 骤降至 0.7–11.1M、电信 50% 丢包）",
+      "focus": [
+        "昼夜与晚高峰实测",
+        "$8.99/月",
+        "rdp.monster / 法国VPS"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/rdpmonster-fr-basic-review/",
+      "updated": "2027-01-01"
+    },
+    {
+      "title": "rdp.monster 香港高性能型 Swift（2C4G $15.99/月）测评",
+      "desc": "强算力弱线路的香港偏科计算节点（Ryzen 9 级 GB6 单核 1687–1781 / 多核 2855–2914、4K 混合 99.6k–116.6k IOPS、64M fdatasync 1228.8 MB/s、Steal 0.75%–2.21%，沪浙移动 36–43ms 直连；但 AS133398 多库漂移上海 CN/塞舌尔 SC 致 OpenAI & Anthropic API 403、ChatGPT 403 与 Claude 地区受限，电联走 HGC→TATA 绕路 171–252ms 且 20:30 真晚高峰多点 25–75% 丢包与 0.1–3.9M 测速，国际 iperf3 出站仅 10–91 Mbps）",
+      "focus": [
+        "昼夜与晚高峰实测",
+        "$15.99/月",
+        "rdp.monster / 香港VPS"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/rdpmonster-hk-swift-review/",
+      "updated": "2027-01-01"
+    },
+    {
+      "title": "Akamai (Linode) 新加坡 2 号 Singapore 2（Linode 8GB $48/月）测评",
+      "desc": "狮城全流媒体解锁与移动直连轻计算节点（104.64 新段昼夜 7 大流媒体含完整 Netflix & Disney+ 全原生解锁 [SG]、ipapi 0.04% / Scamalytics 24、移动 AS20940→CMI 广州 44ms / 上海 65–67ms / 北京 77–80ms 直连、1M 9.34 GB/s NVMe 与本地 9.15G；但实测 CPU 释放明显偏低——白天 GB6 840/2592、晚高峰跌至 692/1874，电联绕 NTT/TATA 249–492ms 且昼夜测速仅 0.1–2.9M，CF 96 同拦 Claude 与 Grok 网页版均 403 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-singapore-2-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Akamai (Linode) 东京 3 号 Tokyo 3（Linode 8GB $48/月）测评",
+      "desc": "日本本土高 I/O 建站、日区全流媒体解锁与移动直连推荐（104.105 新段昼夜 7 大流媒体含完整 Netflix & Disney+ 全原生解锁 [JP]、ipapi 0.01% / Scamalytics 24、移动 AS20940→CMI 上海 39–47ms / 北京 55–57ms / 广州 68ms 直连、EPYC 7713 GB6 4182–4539 零超售、1M 10.70 GB/s NVMe、64M fsync 875 MB/s 且 AI API 4/4 直通；但电联绕 NTT/KDDI 233–412ms 且昼夜测速偏低、CF 95 拦网页 Claude 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-tokyo-3-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Akamai (Linode) 金奈 Chennai（Linode 8GB $48/月）测评",
+      "desc": "印度南部与东南亚联动高随机 I/O 业务推荐（4K 混合高达 97.3k IOPS / 389 MB/s、新加坡 32ms IPv6 3.19/6.95 Gbps、上海联通 104–116ms 白天上行 149.9M、EPYC 7713 GB6 1078–1085/3122–3431 零超售且 172.232 新段 Scamalytics 24；但 1M 顺序盘封顶 ~1.28 GB/s、晚高峰大陆三网上行 0.1–0.5M、MetaAI 误标 CN、Netflix 仅自制、Disney+/Reddit 屏蔽、CF 96 拦 Claude 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-chennai-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Akamai (Linode) 孟买 Mumbai（Linode 8GB $48/月）测评",
+      "desc": "印度西岸与南亚—中东—欧洲桥接业务推荐（新加坡 52ms IPv6 2.92/3.17 Gbps、阿姆斯特丹 117ms 1.82G、EPYC 7713 GB6 1016–1057/3211–3262、4K 80.9k IOPS、GitHub 29–42ms 且 AI API 4/4 直通；但国内三网全走 TATA 电信高达 343–389ms 且晚高峰上行 0.1–6.1M、Netflix 仅自制、Disney+/Reddit 屏蔽、CF 96 拦 Claude 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-mumbai-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Akamai (Linode) 米兰 Milan（Linode 8GB $48/月）测评",
+      "desc": "南欧与泛欧旗舰级 10G 互联建站推荐（阿姆斯特丹 22ms 双栈 4.77/10.6 Gbps、伦敦 22ms 5.29/7.08G、1M 10.70 GB/s 旗舰 NVMe、64M fsync 844 MB/s、EPYC 7713 昼夜恒定 GB6 1282–1305/4357–4394 且 172.232 广播米兰段 Scamalytics 24 / IP2Location 1；但国内晚高峰上行 0.1–4.7M、Netflix 仅自制、Disney+/AmazonPV/Reddit 屏蔽、CF 94 拦 Claude 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-milan-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Akamai (Linode) 华盛顿 Washington（Linode 8GB $48/月）测评",
+      "desc": "美东核心与欧美跨洋旗舰生产建站推荐（1M 11.13 GB/s 旗舰 NVMe、64M fsync 918 MB/s、4K 88.5k IOPS、EPYC 7713 昼夜恒定 GB6 1395–1416/4417–4458、纽约 7.4ms 5.85G、伦敦 77ms 3.00G、GitHub/DockerHub 23–25ms 且 172.239 新段 Scamalytics 24；但国内晚高峰上行 0.1–1.2M、MetaAI 误标 CN、Netflix 仅自制、Disney+/Reddit 屏蔽、CF 92–94 拦 Claude 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-washington-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Akamai (Linode) 迈阿密 Miami（Linode 8GB $48/月）测评",
+      "desc": "拉美门户与重 I/O 旗舰生产建站推荐（满血 EPYC 7713 GB6 1424–1448/4739–4861 零超售、4K 92.0k IOPS、64M fsync 941 MB/s、1M 7.44 GB/s、本地 HTTP P95 0.60ms、纽约 7.08G + 南美智利 IPv6 2.18G 且 172.235 新段 Scamalytics 24；但国内三网延迟 215–433ms 且晚高峰上行 0.1–0.3M、Netflix 仅自制、Disney+/Reddit 屏蔽、CF 95 拦 Claude 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-miami-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Akamai (Linode) 亚特兰大 Atlanta（Linode 8GB $48/月）测评",
+      "desc": "美东南部与拉美北部高算力建站推荐（EPYC 7713 白天 GB6 1344/4368 零超售、4K 87.5k IOPS、TLS 3717 MB/s、纽约 20ms IPv6 8.85G、伦敦 2.45G、南美 2.07G 且 AI API 4/4 直通；但 172.105 老段 Scamalytics 59 / 3 条黑名单、Netflix 仅自制、Disney+/Reddit 屏蔽、广州移动昼夜超时、晚高峰大陆上行 0.1–0.3M、CF 92 拦 Claude 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-atlanta-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Akamai (Linode) 达拉斯 Dallas（Linode 8GB $48/月）测评",
+      "desc": "全美对称互联与高算力/大块 NVMe 生产建站推荐（EPYC 7642 零超售 GB6 1285–1295/4071–4108、1M 9.53 GB/s NVMe、64M fsync 713 MB/s、本地 HTTP P95 0.48ms、纽约 5.24G / 洛杉矶 4.96G 且 AI API 4/4 直通；但 45.33 老段 Scamalytics 59 / DBIP 100 / 4 条黑名单、Netflix 仅自制、Disney+/Reddit 屏蔽、晚高峰大陆上行 0.1–1.5M、CF 92–93 拦 Claude 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-dallas-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Akamai (Linode) 芝加哥 Chicago（Linode 8GB $48/月）测评",
+      "desc": "北美全境均衡互联与开发者 API/建站推荐（纽约双栈 5.19/9.19 Gbps、洛杉矶 3.96G、伦敦/阿姆斯特丹 2.4G、EPYC 7713 GB6 1059–1103/2973–3091 零超售、4K 88.1k IOPS、AI API 4/4 直通且原生芝加哥 Scamalytics 24；但国内三网走普通国际线且晚高峰上行回落至 0.2–0.4M、Disney+/Reddit 屏蔽、CF 91–98 拦网页 Claude 且封 25 端口）",
+      "focus": [
+        "昼夜双时段实测",
+        "$48.00/月",
+        "Akamai / Linode"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-chicago-8gb-review/",
+      "updated": "2026-12-31"
+    },
+    {
+      "title": "Yinnet 荫云韩国双 ISP VPS ②（AS9848 Sejong 国际线路）测评",
+      "desc": "仅适合特定场景（韩国 AS9848 原生双 ISP 纯净度顶尖：四库家宽 + IPPure 2% 极度纯净 + Net.Coffee/Aiip.si 双 100 + IP.SB 88 + 韩区流媒体/GPT/Gemini/Grok/AI API 4/4 直通，东京 32–37ms 182M 适合配中转作韩国落地；但三网国际线全绕路且晚高峰上行仅 0.1–0.2M、CF 93–94 拦 claude.ai 网页、E5 算力入门无 Swap 且 HTTP/3 超时）",
+      "focus": [
+        "昼夜双时段实测",
+        "$14.00 USD/月",
+        "Yinnet / 荫云"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/yinnet-kr-vps2-review/",
+      "updated": "2026-12-30"
+    },
+    {
       "title": "Akamai (Linode) 多伦多（8GB $48/月）测评",
       "desc": "记录加拿大多伦多 4C EPYC 7642 / 8G / 160G NVMe / 5TB 双栈（AS63949）昼夜实测：纽约双栈 5.36/8.46G、欧陆 2.93G、1M 8.06G 盘、6 库精准多伦多；但同价交付旧代 7642（4K 55.1k）、172.105 老段 Scamalytics 60 高风险且 CF 82–90 拦 Claude。",
       "focus": [
@@ -1542,7 +1685,8 @@
         "6 库精准多伦多 / 8G 盘",
         "旧代 7642 / 60 分高风险"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-toronto-8gb-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-toronto-8gb-review/",
+      "updated": "2026-12-29"
     },
     {
       "title": "Akamai (Linode) 斯德哥尔摩（8GB $48/月）测评",
@@ -1552,7 +1696,8 @@
         "7.22G 盘 / 14/14 零丢包",
         "单线程 0–2M / CF 97"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-stockholm-8gb-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-stockholm-8gb-review/",
+      "updated": "2026-12-29"
     },
     {
       "title": "Akamai (Linode) 圣保罗（8GB $48/月）测评",
@@ -1562,7 +1707,8 @@
         "满血 GB6 3664 / 智利 4G",
         "绕美 322ms / CF 96"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-saopaulo-8gb-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-saopaulo-8gb-review/",
+      "updated": "2026-12-29"
     },
     {
       "title": "Akamai (Linode) 阿姆斯特丹（8GB $48/月）测评",
@@ -1572,7 +1718,8 @@
         "Net.Coffee 87 / 仅 2/14 丢包",
         "GB6 2423 / CF 96"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-amsterdam-8gb-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-amsterdam-8gb-review/",
+      "updated": "2026-12-29"
     },
     {
       "title": "Akamai (Linode) 纽瓦克（8GB $48/月）测评",
@@ -1582,7 +1729,8 @@
         "98.1k IOPS / 美区 Netflix",
         "老段 57 分 / CF 92"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-newark-8gb-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-newark-8gb-review/",
+      "updated": "2026-12-29"
     },
     {
       "title": "Akamai (Linode) 巴黎（8GB $48/月）测评",
@@ -1592,7 +1740,8 @@
         "98.3k IOPS / 9.94G 盘",
         "Disney+ 屏蔽 / CF 96"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-paris-8gb-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-paris-8gb-review/",
+      "updated": "2026-12-29"
     },
     {
       "title": "Akamai (Linode) 雅加达（8GB $48/月）测评",
@@ -1602,7 +1751,8 @@
         "狮城 9G / 7 大全解 [ID]",
         "电联绕路 / CF 96"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-jakarta-8gb-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-jakarta-8gb-review/",
+      "updated": "2026-12-29"
     },
     {
       "title": "FREAKHOSTING 洛杉矶 Premium VPS PVPS-1（€5.99/月）测评",
@@ -1612,107 +1762,8 @@
         "140k IOPS / LA 8.59G",
         "VPS 不退款 / CF 95"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/freakhosting-la-pvps1-review/"
-    },
-    {
-      "title": "Netcup 德国纽伦堡 VPS piko G11s（€1/月）测评",
-      "desc": "记录德国纽伦堡 1C / 1G+2G Swap / 30G / 1Gbps 双栈（€1/月限时活动款，AS197540）昼夜双时段实测：带载 Docker 稳跑 13 天 0% Steal、4K 29.8k IOPS / 1M 1.46 GB/s、双栈欧口与纽约破 1 Gbps 晚高峰零衰减、IPv6 解锁完整 Netflix/Disney+；但单核 640 偏弱、国内晚高峰 4/13 丢包且 CF 98 拦 Claude。",
-      "focus": [
-        "€1/月 · 30G 29.8k",
-        "双栈千兆零衰减",
-        "IPv6 解锁 / CF 98"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/netcup-de-piko-1eur-review/"
-    },
-    {
-      "title": "Akamai (Linode) 悉尼（8GB $48/月）测评",
-      "desc": "记录悉尼 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：拿下 9 机房第一 4K 104k IOPS 与广州移动 134ms；但本地带宽仅 ~938 Mbps 千兆级、Scamalytics 63 高风险居 9 机房之首、Netflix 失败、8/13 丢包且 CF 98 拦 Claude。",
-      "focus": [
-        "$48/月 · 104k IOPS",
-        "仅 ~1G 口 / 广移动 134ms",
-        "Scamalytics 63 / 8/13 丢包"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-sydney-8gb-review/"
-    },
-    {
-      "title": "Akamai (Linode) 伦敦（8GB $48/月）测评",
-      "desc": "记录伦敦 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：GB6 3668、9.10 GB/s NVMe、纽约双栈 3.02G（74ms）且晚高峰 ping.pe 仅 3/13 大陆测点丢包居 9 机房最轻；但双栈 Gemini 屏蔽、YouTube 禁会员、电信 261–280ms 且 CF 97 拦 Claude。",
-      "focus": [
-        "$48/月 · 纽约 3G 口",
-        "9.1G 盘 / 仅 3/13 丢包",
-        "Gemini 屏蔽 / CF 97"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-london-8gb-review/"
-    },
-    {
-      "title": "Akamai (Linode) 法兰克福（8GB $48/月）测评",
-      "desc": "记录法兰克福 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：拿下 9 机房算力/磁盘双料第一（GB6 4687、512K 12.08 GB/s NVMe）、欧洲 6.3G 枢纽、Net.Coffee 83 纯净且京电信 145ms；但广播 DE、云厂 6/13 丢包且 CF 97 拦 Claude。",
-      "focus": [
-        "$48/月 · 9 机房性能第 1",
-        "GB6 4687 / 12 GB/s 盘",
-        "Net.Coffee 83 / CF 97"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-frankfurt-8gb-review/"
-    },
-    {
-      "title": "Akamai (Linode) 西雅图（8GB $48/月）测评",
-      "desc": "记录西雅图 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：美西三机房算力/磁盘/IP 三料第一（GB6 3628、NVMe 4K 95.2k IOPS / 1M 7.00 GB/s、IPPure 32% / Net.Coffee 82）；但国内绕行致沪联通 427ms、7/13 丢包且 CF 98 拦 Claude。",
-      "focus": [
-        "$48/月 · 7.0G NVMe",
-        "GB6 3628 / Net.Coffee 82",
-        "国内 7/13 丢包 / CF 98"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-seattle-8gb-review/"
-    },
-    {
-      "title": "Akamai (Linode) 弗里蒙特（8GB $48/月）测评",
-      "desc": "记录弗里蒙特 4C EPYC 7642 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：硅谷湾区 1ms 本地互联与纽约 3.22G 大口稳；但同价仅给旧代 7642、4K 40.6k IOPS、23.92 老段 IPPure 66% / Scamalytics 56、沪联通 407ms 且 CF 96 拦 Claude。",
-      "focus": [
-        "$48/月 · 硅谷 1ms",
-        "旧代 7642 / 40.6k IOPS",
-        "老段 IPPure 66% / CF 96"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-fremont-8gb-review/"
-    },
-    {
-      "title": "Akamai (Linode) 洛杉矶（8GB $48/月）测评",
-      "desc": "记录洛杉矶 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：本地 6.04 Gbps、4K 94.1k IOPS、晚高峰测速 440M、Scamalytics 23 且电信 154–171ms 居美西最优；但 1M 顺序写控在 640 MB/s、沪联通 410ms / 6/13 丢包且 CF 98 拦 Claude。",
-      "focus": [
-        "$48/月 · 本地 6G 口",
-        "94.1k IOPS / Scamalytics 23",
-        "联通 410ms / CF 98"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-los-angeles-8gb-review/"
-    },
-    {
-      "title": "Akamai (Linode) 新加坡（8GB $48/月）测评",
-      "desc": "记录新加坡 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：2025-11 新段拿下亚太唯一 7 大流媒体全原生解锁 [SG]，本地 6.83 Gbps、移动 49–80ms 0% 丢包；但电联 253–518ms 重度丢包、CF 98 拦 Claude 且封 25 端口。",
-      "focus": [
-        "$48/月 · 7 大全解",
-        "狮城 6.8G / 移动 49ms",
-        "电联绕路 / CF 98"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-singapore-8gb-review/"
-    },
-    {
-      "title": "Akamai (Linode) 大阪（8GB $48/月）测评",
-      "desc": "记录日本大阪 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：Sysbench 13112 较东京翻倍、NVMe 4K 93.8k IOPS / 1M 10.81 GB/s 断层领先，IPPure 26% / Scamalytics 23；但移动 92–110ms 弱于东京、电联绕路且 CF 97 拦 Claude。",
-      "focus": [
-        "$48/月 · 10.8G NVMe",
-        "EPYC 7713 / 93.8k IOPS",
-        "电联绕路 / CF 97"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-osaka-8gb-review/"
-    },
-    {
-      "title": "Akamai (Linode) 东京 Tokyo 2（8GB $48/月）测评",
-      "desc": "记录日本东京 4C EPYC 7642 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：零超售 4C8G、64M fdatasync 943 MB/s、东京 5.44G 大口且移动 CMI 直连 36.6–65ms 零丢包；但沪粤联通飙至 511ms、Scamalytics 56 且 CF 98 拦 Claude。",
-      "focus": [
-        "$48/月 · 移动 37ms",
-        "5.4G 大口 / 零超售",
-        "电联 511ms / CF 98"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akamai-tokyo-8gb-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/freakhosting-la-pvps1-review/",
+      "updated": "2026-12-28"
     },
     {
       "title": "六六云 666Clouds 德国双 ISP（¥50/月）测评",
@@ -1722,17 +1773,118 @@
         "CF 68 直开 Claude",
         "千兆欧口 / 4K 限速"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/666clouds-de-isp-50m-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/666clouds-de-isp-50m-review/",
+      "updated": "2026-12-26"
     },
     {
-      "title": "ColoCrossing 洛杉矶 1GB KVM（$11.11/年）测评",
-      "desc": "记录洛杉矶 1C E5-2683 v4 开放 VT-x / 1G+1G Swap / 实给 30G SSD / 20TB 纯 IPv4（活动 $11.11/年，官网常规 $3.95/月，AS36352）早晚双时段实测：0% Steal、4K 13.5k IOPS、洛杉矶 557–647M、6 库精准原生洛杉矶且 GPT/Gemini 直开；但全线 Cogent 普通回程晚高峰联通飙至 227–387ms、5/13 大陆节点丢包、25 端口不可达且 CF 95–96/100 拦 Claude。",
+      "title": "Netcup 德国纽伦堡 VPS piko G11s（€1/月）测评",
+      "desc": "记录德国纽伦堡 1C / 1G+2G Swap / 30G / 1Gbps 双栈（€1/月限时活动款，AS197540）昼夜双时段实测：带载 Docker 稳跑 13 天 0% Steal、4K 29.8k IOPS / 1M 1.46 GB/s、双栈欧口与纽约破 1 Gbps 晚高峰零衰减、IPv6 解锁完整 Netflix/Disney+；但单核 640 偏弱、国内晚高峰 4/13 丢包且 CF 98 拦 Claude。",
       "focus": [
-        "$11.11/年 · 30G SSD",
-        "开放 VT-x / 20TB",
-        "Cogent 晚高峰丢包"
+        "€1/月 · 30G 29.8k",
+        "双栈千兆零衰减",
+        "IPv6 解锁 / CF 98"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/ccs-la-11-11y-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/netcup-de-piko-1eur-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Akamai (Linode) 悉尼（8GB $48/月）测评",
+      "desc": "记录悉尼 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：拿下 9 机房第一 4K 104k IOPS 与广州移动 134ms；但本地带宽仅 ~938 Mbps 千兆级、Scamalytics 63 高风险居 9 机房之首、Netflix 失败、8/13 丢包且 CF 98 拦 Claude。",
+      "focus": [
+        "$48/月 · 104k IOPS",
+        "仅 ~1G 口 / 广移动 134ms",
+        "Scamalytics 63 / 8/13 丢包"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-sydney-8gb-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Akamai (Linode) 伦敦（8GB $48/月）测评",
+      "desc": "记录伦敦 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：GB6 3668、9.10 GB/s NVMe、纽约双栈 3.02G（74ms）且晚高峰 ping.pe 仅 3/13 大陆测点丢包居 9 机房最轻；但双栈 Gemini 屏蔽、YouTube 禁会员、电信 261–280ms 且 CF 97 拦 Claude。",
+      "focus": [
+        "$48/月 · 纽约 3G 口",
+        "9.1G 盘 / 仅 3/13 丢包",
+        "Gemini 屏蔽 / CF 97"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-london-8gb-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Akamai (Linode) 法兰克福（8GB $48/月）测评",
+      "desc": "记录法兰克福 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：拿下 9 机房算力/磁盘双料第一（GB6 4687、512K 12.08 GB/s NVMe）、欧洲 6.3G 枢纽、Net.Coffee 83 纯净且京电信 145ms；但广播 DE、云厂 6/13 丢包且 CF 97 拦 Claude。",
+      "focus": [
+        "$48/月 · 9 机房性能第 1",
+        "GB6 4687 / 12 GB/s 盘",
+        "Net.Coffee 83 / CF 97"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-frankfurt-8gb-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Akamai (Linode) 西雅图（8GB $48/月）测评",
+      "desc": "记录西雅图 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：美西三机房算力/磁盘/IP 三料第一（GB6 3628、NVMe 4K 95.2k IOPS / 1M 7.00 GB/s、IPPure 32% / Net.Coffee 82）；但国内绕行致沪联通 427ms、7/13 丢包且 CF 98 拦 Claude。",
+      "focus": [
+        "$48/月 · 7.0G NVMe",
+        "GB6 3628 / Net.Coffee 82",
+        "国内 7/13 丢包 / CF 98"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-seattle-8gb-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Akamai (Linode) 弗里蒙特（8GB $48/月）测评",
+      "desc": "记录弗里蒙特 4C EPYC 7642 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：硅谷湾区 1ms 本地互联与纽约 3.22G 大口稳；但同价仅给旧代 7642、4K 40.6k IOPS、23.92 老段 IPPure 66% / Scamalytics 56、沪联通 407ms 且 CF 96 拦 Claude。",
+      "focus": [
+        "$48/月 · 硅谷 1ms",
+        "旧代 7642 / 40.6k IOPS",
+        "老段 IPPure 66% / CF 96"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-fremont-8gb-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Akamai (Linode) 洛杉矶（8GB $48/月）测评",
+      "desc": "记录洛杉矶 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：本地 6.04 Gbps、4K 94.1k IOPS、晚高峰测速 440M、Scamalytics 23 且电信 154–171ms 居美西最优；但 1M 顺序写控在 640 MB/s、沪联通 410ms / 6/13 丢包且 CF 98 拦 Claude。",
+      "focus": [
+        "$48/月 · 本地 6G 口",
+        "94.1k IOPS / Scamalytics 23",
+        "联通 410ms / CF 98"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-los-angeles-8gb-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Akamai (Linode) 新加坡（8GB $48/月）测评",
+      "desc": "记录新加坡 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：2025-11 新段拿下亚太唯一 7 大流媒体全原生解锁 [SG]，本地 6.83 Gbps、移动 49–80ms 0% 丢包；但电联 253–518ms 重度丢包、CF 98 拦 Claude 且封 25 端口。",
+      "focus": [
+        "$48/月 · 7 大全解",
+        "狮城 6.8G / 移动 49ms",
+        "电联绕路 / CF 98"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-singapore-8gb-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Akamai (Linode) 大阪（8GB $48/月）测评",
+      "desc": "记录日本大阪 4C EPYC 7713 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：Sysbench 13112 较东京翻倍、NVMe 4K 93.8k IOPS / 1M 10.81 GB/s 断层领先，IPPure 26% / Scamalytics 23；但移动 92–110ms 弱于东京、电联绕路且 CF 97 拦 Claude。",
+      "focus": [
+        "$48/月 · 10.8G NVMe",
+        "EPYC 7713 / 93.8k IOPS",
+        "电联绕路 / CF 97"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-osaka-8gb-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Akamai (Linode) 东京 Tokyo 2（8GB $48/月）测评",
+      "desc": "记录日本东京 4C EPYC 7642 / 8G / 160G / 5TB 双栈（AS63949）昼夜实测：零超售 4C8G、64M fdatasync 943 MB/s、东京 5.44G 大口且移动 CMI 直连 36.6–65ms 零丢包；但沪粤联通飙至 511ms、Scamalytics 56 且 CF 98 拦 Claude。",
+      "focus": [
+        "$48/月 · 移动 37ms",
+        "5.4G 大口 / 零超售",
+        "电联 511ms / CF 98"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akamai-tokyo-8gb-review/",
+      "updated": "2026-12-25"
     },
     {
       "title": "Yinnet 荫云香港双 ISP VPS ②（$14/月 HGC）测评",
@@ -1742,297 +1894,8 @@
         "五库家宽 / IPPure 3%",
         "禁 80/443 · 亚太稳"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/yinnet-hk-vps2-review/"
-    },
-    {
-      "title": "Yinnet 荫云日本双 ISP VPS ②（$14/月 IIJ）测评",
-      "desc": "记录东京 2C Xeon 6138 / 2G / 20G / 300Mbps·2TB 纯 IPv4（月付 $14，本次测试机由 YINNET 免费提供一个月，AS2497 IIJ）08:00 早间与 20:00 晚高峰双时段实测：原生四库家宽、IPPure 5% 极度纯净、IP.SB 88、CF 61/100 且移动晚高峰 67–70ms 稳；但电信晚高峰飙至 176–712ms、绕港 253ms、东京出向 769→180M 且 4K 盘限 6.2k IOPS。",
-      "focus": [
-        "$14/月 · 东京双 ISP",
-        "IPPure 5% / CF 61",
-        "08:00 vs 20:00 IIJ"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/yinnet-jp-vps2-review/"
-    },
-    {
-      "title": "Ravnix 亚特兰大 Legacy EPYC 1GB（$12/年）测评",
-      "desc": "记录亚特兰大 1C EPYC 7702 / 1G / 10G NVMe / 2TB / /56 双栈（LET $12/年，正价 2G $23/年，AS401486）昼夜双时段实测：4K 100.4k IOPS NVMe、human 93.65%、IP.SB 85 全 11 项绿标且 AI/YT 4K 昼夜全通；但美东 Arelion 普通线晚高峰 4/13 丢包、10G 盘紧凑且 25 端口阻断。",
-      "focus": [
-        "$12/年 · 100k NVMe",
-        "human 93.65% / IP.SB 85",
-        "美东纯净落地"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/ravnix-atl-1gb-epyc-review/"
-    },
-    {
-      "title": "DesiVPS 圣何塞 1GB KVM（$18.99/年不限流）测评",
-      "desc": "记录圣何塞 1C E5-2690 v4 / 1G / 25G SSD / 不限流双栈（活动 $18.99/年，常规 $20/年 2TB，AS133619）昼夜双时段实测：真 SSD 17.8k IOPS、洛杉矶 3.11 Gbps、IP.SB 81 且 GPT/Claude/Gemini 与 YT 4K（28.8–41.8M）全通；但普通回程晚高峰联通 228–254ms、3/13 丢包且广播 IP 漂移。",
-      "focus": [
-        "$18.99/年 · 不限流",
-        "双栈 / 25G 真 SSD",
-        "AI+YT 4K 全通"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/desivps-sj-1gb-kvm-review/"
-    },
-    {
-      "title": "LayerOne 坦帕 gc.nano（LET $15.12/年）测评",
-      "desc": "记录坦帕 1C Xeon Gold 5218 / 2G / 20G / 2.92TB 纯 IPv4（LET 活动款 $15.12/年，官网同 2G 档正价年付 $50.40/年，AS31916）昼夜双时段实测：2.3 Gbps 级美欧大口、原生美区 7 大解锁、25 端口可用且 GPT/Claude/Gemini 昼夜全开；但 4K 盘限速 2k IOPS、晚高峰 5/13 大陆节点丢包且风控分歧显著。",
-      "focus": [
-        "$15.12/年 · 2G 内存",
-        "2.3G 美欧大口 / 25 口",
-        "AI 全直开 / 4K 限速"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/layerone-tampa-gc-nano-review/"
-    },
-    {
-      "title": "ServerHost 纽约水牛城 8GB Linux VPS（$42.99/年）测评",
-      "desc": "记录水牛城 4C Xeon E5-2660 v2 / 8G / 120G NVMe / 不限流量纯 IPv4（优惠码 CM8GBLX 循环 $42.99/年，原价 $288/年，AS36352）昼夜双时段实测：Steal 0%、开放嵌套虚拟化、25 端口 10 大邮局可通、美欧不限流大口稳（纽约 478M / 洛杉矶 448M）；但三网走 AS1299/174 普通回程晚高峰 5/13 大陆测点丢包且 CF 96–98/100 拦 Claude。",
-      "focus": [
-        "$42.99/年 · 4C8G",
-        "不限流 / 25 端口通",
-        "美东普通回程"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/serverhost-buffalo-8g-review/"
-    },
-    {
-      "title": "RackNerd 洛杉矶 2GB KVM（$14/年老款）6 个月复测",
-      "desc": "保留 2026-06 首测 4 图并补齐 2026-12-18 昼夜双时段、YABS 与 24 站真 Chrome 复验（官网常规 2G $35.99/年，AS36352）：升级 Debian 13 稳跑 62 天、硬件零缩水（GB6 452/814、SSD 34.2k IOPS）、IPv4 25 端口仍开放且 GPT/Claude/Gemini 昼夜全通；但 Cogent 普通回程晚高峰 6/13 大陆节点丢包 25%–50%。",
-      "focus": [
-        "6 个月复测 · $14/年",
-        "25 端口开放 / 20TB",
-        "Cogent 晚高峰丢包"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/"
-    },
-    {
-      "title": "BuyVM 拉斯维加斯 RYZEN KVM 512M（SLICE 512）测评",
-      "desc": "记录拉斯维加斯 1C Ryzen 9 3900X / 512M / 10G NVMe / 不限流量纯 IPv4（官网 $24/年、实测续费 $30/年，AS53667）昼夜双时段实测：NVMe 4K 148.4k IOPS / 512K 5.26 GB/s、开放嵌套虚拟化、北美大口充裕且 GPT/Claude/Gemini 昼夜直开；但全走 HE 普通回程、晚高峰重庆丢包 50%、仅 457 MiB 内存且传统风控偏高。",
-      "focus": [
-        "$24/年 · 续费$30",
-        "不限流 / 5.26G NVMe",
-        "HE 普通回程"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/buyvm-lv-ryzen-512m-review/"
-    },
-    {
-      "title": "Evoxt 马来西亚吉隆坡 VM-0.5（优质网络+）测评",
-      "desc": "记录吉隆坡 1C EPYC-Genoa 4.29GHz / 512M / 5G NVMe / 1Gbps·250G（官网 $3.49/月·年缴 $37.69 Low Stock，AS149440）昼夜双时段实测：单核 5411、稳跑 59 天、联通 AS9929 + 移动 CMI + 电信 163 晚高峰零抖动且 12/13 大陆节点 0% 丢包；同时披露 512M/5G/250G 极小规格、IPv4 MY/SG 分歧与晚高峰 CF 96/100 拦 Claude。",
-      "focus": [
-        "$3.49/月 · EPYC 5411",
-        "联通 9929 / 0% 丢包",
-        "512M/250G 轻量边界"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/evoxt-kl-my-vm05-review/"
-    },
-    {
-      "title": "Yinnet 荫云新加坡 VPS ②（双原生国际线）测评",
-      "desc": "记录新加坡 2C Xeon 8269CY / 2G / 20G / 1Gbps·4TB 双原生（本次测试机由 YINNET 免费提供一个月，官网常规月付价 16 美元起，AS154690）双时段与 35 目标东南亚专项实测：千兆国际口充裕、IP.SB 89 分、移动 50–82ms 零抖动且东南亚云厂全 0% 丢包；但 4K 磁盘限速 2.0k IOPS、电信联通绕行、大马 TM 晚高峰飙至 84ms 且 CF 96/100 拦 Claude。",
-      "focus": [
-        "$16/月起 · 1Gbps·4TB",
-        "新加坡双原生",
-        "东南亚昼夜专项"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/yinnet-sg-vps2-review/"
-    },
-    {
-      "title": "VMISS 洛杉矶 CN2 GIA（US.LA.CN2.Basic）6 个月复测",
-      "desc": "记录洛杉矶 1C Broadwell / 1G / 10G / 200M·300G 纯 IPv4（官网 $6 CAD/月起当前缺货，AS979）半年双时段复测：稳跑 183 天、CN2 仍在、原生美 IP 稳开 GPT/Claude/Gemini 与晚高峰 YT 4K（41.8M）；但磁盘 4K 跌至 3.7k IOPS、晚高峰腾讯系局部丢包。",
-      "focus": [
-        "6 个月复测",
-        "原生美 IP + CN2",
-        "磁盘性能回落"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/"
-    },
-    {
-      "title": "VMISS 洛杉矶三网优化 US.LA.TRI.Basic 测评",
-      "desc": "记录洛杉矶 1C EPYC-Milan / 1G / 10G NVMe / 200M·500G 双栈（AS1054，年付 $40 CAD 样机，官网 $8 CAD/月起当前缺货）昼夜双时段实测：联通 9929 + 移动 CMIN2 晚高峰延迟仅差 ±2ms、ping.pe 13 个大陆节点全线 0% 丢包、IP.SB 85 分、CF 49/100 且 GPT/Claude/Gemini 全直开。",
-      "focus": [
-        "晚高峰 0% 丢包",
-        "9929 / CMIN2",
-        "EPYC + AI 全通"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/vmiss-us-la-tri-basic-review/"
-    },
-    {
-      "title": "VMISS 香港国际线路 CN.HK.INTL.Basic 测评",
-      "desc": "记录香港 1C Skylake / 1G / 10G SSD / 500Mbps·1TB 双栈（官网 $30 CAD/年有货，AS967）13:22 白天与 20:25 晚高峰双时段实测：稳跑 182 天、SSD 4K 68.8k IOPS、晚高峰香港 Speedtest 370/207M 且 IPv6 新加坡下行 5.2G；但无大陆优化致电信绕路、晚高峰粤联通飙 560ms、双栈港/加分歧且不支持 GPT/Claude。",
-      "focus": [
-        "$30 CAD/年有货",
-        "500M 国际口",
-        "稳跑 182 天"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/vmiss-cn-hk-intl-basic-review/"
-    },
-    {
-      "title": "YxVM 香港 Eco Basic（$3/月老套餐）测评",
-      "desc": "记录香港 1C Xeon 8259CL / 768M / 5G / 1TB 双栈（老款 $3/月，现售 Eco Standard $5/月起，AS49304）13:13 白天与 22:43 晚高峰双时段实测：香港 ~7.1G / 新加坡 857M 国际大口零衰减、移动回程 58–80ms 且 NF/D+/Gemini 通；但 5G 盘限速 101 MB/s、晚高峰大陆丢包 25%–100% 且 CF 94/100。",
-      "focus": [
-        "$3/月老款 · 现售$5起",
-        "移动 58–80ms",
-        "国际大口子"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/yxvm-hk-eco-basic-review/"
-    },
-    {
-      "title": "NordvaCloud 香港 2C2G 样机 VPS 测评",
-      "desc": "记录香港 2C AMD EPYC / 2G / 40G NVMe（AS133752 Leaseweb HK，官网暂未公开定价）白天与 22:01 晚高峰双时段实测：GB6 1685/3024、香港 ~8.8G / 新加坡 3G 国际大口与华南/华东移动 CMI 直连 14–35ms；但电信绕美 ~300ms、联通 202–258ms、不支持 GPT/Claude 且 CF 晚高峰 96/100。",
-      "focus": [
-        "香港样机未定价",
-        "移动 14–35ms",
-        "亚太 10G 级大口"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/nordvacloud-hk-2c2g-review/"
-    },
-    {
-      "title": "BageVM 洛杉矶 LA2 TINY（$14.69/年）测评",
-      "desc": "记录洛杉矶 1C Ryzen 9950X / 1G DDR5 / 20G NVMe / 1G 口（老款 $14.69/年 5TB，常规 $2.99/月 4TB）昼夜双时段与真人登录实测：单核 5578、4K 123k IOPS、GPT/Claude/Gemini 实测出图零降智且 Netflix DNS 实播可用；但普通国际线晚高峰联通飙至 380–435ms、上海丢包 50%，更适合配合中转作美西落地。",
-      "focus": [
-        "$14.69/年 9950X",
-        "AI/NF 真人实测",
-        "08:00/20:00 对比"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/bagevm-la2-tiny-review/"
-    },
-    {
-      "title": "NordvaCloud 法兰克福 Small VPS 测评",
-      "desc": "记录德国法兰克福 1C6G / 40G NVMe / 5TB（€4.42/月，当前缺货）08:00 白天与 20:00 晚高峰双时段实测：6G 无超售内存、高速 NVMe 与欧洲 ~800M 稳跑，GPT / Gemini / YouTube 直开；但单核实测 2.25GHz / GB6 855 低于标称，移动晚高峰飙至 405ms、电信丢包 12%–30% 且 CF 92/100。",
-      "focus": [
-        "€4.42/月 6G 内存",
-        "08:00/20:00 对比",
-        "当前缺货"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/nordvacloud-de-small-review/"
-    },
-    {
-      "title": "CloudCone 洛杉矶 DC4 年付 $9.5/年测评",
-      "desc": "记录洛杉矶 DC4 1C / 0.5G / 30G / 3TB（$9.5/年、1G 口）昼夜双时段实测：1G 国际口稳跑且 ChatGPT / Gemini 直开、25 端口开放，但全天候经 AS63956 绕路丢包（ITDog 电信 10%–26% 丢包、粤移动绕欧）且 CF 风险 86–89/100。",
-      "focus": [
-        "$9.5/年",
-        "3TB / 1G 口",
-        "昼夜对比"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/cloudcone-la-dc4-9-5y-review/"
-    },
-    {
-      "title": "Haruka 英国一周年限量款 VPS 测评",
-      "desc": "记录英国考文垂 1C1G / 8G / 500Mbps（$14.99/年）昼夜双时段实测：EPYC-Milan 高单核、500M 口稳跑且英国原生 IPv4 直开 ChatGPT / Gemini，但电信连续两晚丢包 11%–36%、8G 盘极紧且 CF 风险 80–89/100。",
-      "focus": [
-        "$14.99/年",
-        "英国原生双栈",
-        "昼夜对比"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/haruka-gb-anniversary-ryzen-review/"
-    },
-    {
-      "title": "Yinnet 荫云美国双 ISP VPS 测评",
-      "desc": "记录美國雙ISP| VPS ①（$32/年续费同价、100Mbps）昼夜双时段实测：洛杉矶原生 AS2914 双 ISP、ChatGPT 与 Gemini 直开，但三网 4837 晚高峰丢包且亚太发速骤降、YouTube 免登录弹机器人验证且 CF 风险 92/100。",
-      "focus": [
-        "$32/年双 ISP",
-        "昼夜对比",
-        "ChatGPT / CF 风控"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/yinnet-us-isp-1-review/"
-    },
-    {
-      "title": "NCCK 首尔双 IP 住宅 VPS 测评",
-      "desc": "记录 KR Residential Pro（$49.90/月，韩国原生住宅 + CN2 双 IPv4）傍晚与 22:00 晚高峰双轮实测：CN2 沪 46–77ms 丢包 0–1%，住宅纯净度 2% 且 ChatGPT 韩区直开，完整拆解双 IP 分工与风控边界。",
-      "focus": [
-        "韩国原生住宅",
-        "CN2 双 IP",
-        "22:00 晚高峰"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/ncck-kr-residential-pro-review/"
-    },
-    {
-      "title": "AkileCloud 圣何塞年付 VPS 测评",
-      "desc": "记录 SJCBGP-1024M（¥40/年、10G 端口）白天与晚高峰双轮实测：国际互联宽裕、4k 磁盘稳，但普通回程晚高峰联通拥堵、1G 无 Swap 易 OOM 且 CF/AI 风控偏高。",
-      "focus": [
-        "¥40/年",
-        "昼夜对比",
-        "AI/CF 风控"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/akilecloud-sjc-bgp-1024m-review/"
-    },
-    {
-      "title": "干杯cloud 家宽 VPS 测评",
-      "desc": "优先看 AT&T AS7018 住宅属性、IP 风险、美国区解锁与 Claude 检测；保留真实账号长期使用边界。",
-      "focus": [
-        "AT&T 住宅出口",
-        "IP 质量",
-        "AI / 流媒体解锁"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/ganbei-cloud-us-residential-vps-review/"
-    },
-    {
-      "title": "SadIDC 洛杉矶 4837 VPS 测评",
-      "desc": "记录 SadIDC 伤心的云 Los.4837 Lv1 的官方套餐、NodeQuality、三网 AS4837 回程、浏览器测速、IP 属性分歧、Claude 环境和 YouTube 4K，重点看低价备用价值与环境泄漏风险。",
-      "focus": [
-        "三网 AS4837",
-        "¥18.88/月",
-        "AI 环境风险"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/sadidc-los-4837-lv1-review/"
-    },
-    {
-      "title": "Bytevirt 日本 ISP VPS 测评",
-      "desc": "记录 Bytevirt VPS-512-KVM-ISP-JP 的官方套餐、NodeQuality、IP 属性、Claude 出口和探针截面，重点看 IIJ ISP 身份、512MB 资源边界与普通回程风险。",
-      "focus": [
-        "AS2497 IIJ",
-        "日本 ISP 出口",
-        "普通回程"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/bytevirt-vps-512-kvm-isp-jp-review/"
-    },
-    {
-      "title": "Lightlayer 圣何塞 SJ-VP04-L（优化网络）测评",
-      "desc": "记录圣何塞 1C1G / 50G SSD / 1TB（常规 $9.90/月、促销 $4.90/月）昼夜双时段实测：连续在线 152 天、电信 CN2 GIA 与移动 CMIN2 晚高峰 0% 丢包；同时披露联通晚高峰切 TATA 308–401ms、4K 限速 1.8k IOPS、GEO 漂移 [SC] 与 CF 95–97 拦 Claude。",
-      "focus": [
-        "电信 CN2 GIA",
-        "移动 CMIN2",
-        "联通晚高峰绕路"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/lightlayer-sj-vp04-l-review/"
-    },
-    {
-      "title": "DMIT LAX.AN4.EB.WEE（$39.90/年）6 个月复测",
-      "desc": "记录洛杉矶 Eyeball 存量活动款半年双时段复测：连续在线 142 天、EPYC 9654 与 2.14 GB/s 磁盘零缩水，三网 9929/CMIN2 晚高峰 13/13 大陆测点 0% 丢包且 IPv4 7 大服务原生全解锁；同时披露 CF 93→97/100 拦 Claude 与 1C1G 轻量边界。",
-      "focus": [
-        "晚高峰 0% 丢包",
-        "9929 / CMIN2",
-        "142 天稳跑"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/dmit-vps-review/"
-    },
-    {
-      "title": "搬瓦工 10G KVM（$18.74/年绝版老款）6 个月复测",
-      "desc": "保留 2026-06 首测 6 图并补齐 12-20 昼夜双时段、YABS 与真 Chrome 复验（AS25820）：升级 Debian 13 + SierraForest、4K 翻倍至 32.2k IOPS / 1M 3.71 GB/s、LA 跃升至 4.77/7.15 Gbps、IPv4 恢复 Netflix 6 大全解且晚高峰 YT 4K 25M 直播；但 512M 极小内存、普通回程且 CF 91 拦 Claude。",
-      "focus": [
-        "6 个月复测 · $18.74/年",
-        "32k IOPS / LA 7.15G",
-        "6 大全解 / CF 91"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/"
-    },
-    {
-      "title": "VMRACK 洛杉矶三网精品测评",
-      "desc": "记录 VMRACK L3.VPS.1C2G.Base 的后台、XY 和 Backtrace 首轮证据，重点看 CN2、9929、CMIN2 回程和后续晚高峰表现。",
-      "focus": [
-        "三网回程",
-        "IP 质量",
-        "晚高峰待补"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/"
-    },
-    {
-      "title": "LisaHost 双 ISP 住宅 IP VPS 测评",
-      "desc": "记录 LisaHost 美国 9929 精品网络双 ISP 住宅 IP VPS 精简版，重点看 AS2914 原生 IP、家宽属性、AI 解锁、9929 / CMIN2 回程和后续风控稳定性。",
-      "focus": [
-        "双 ISP 住宅 IP",
-        "AI 固定出口",
-        "9929 / CMIN2"
-      ],
-      "href": "https://www.vpsknow.com/reviews/vps/lisahost-us-9929-dual-isp-residential-vps-lite-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/yinnet-hk-vps2-review/",
+      "updated": "2026-12-25"
     },
     {
       "title": "Hetzner 德国 CX22（€4.49/月存量）6 个月复测",
@@ -2042,7 +1905,349 @@
         "3.73 GB/s 盘 / 25 口",
         "CF 98/100 拦 Claude"
       ],
-      "href": "https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/"
+      "href": "https://www.vpsknow.com/reviews/vps/hetzner-cx22-review/",
+      "updated": "2026-12-25"
+    },
+    {
+      "title": "Yinnet 荫云日本双 ISP VPS ②（$14/月 IIJ）测评",
+      "desc": "记录东京 2C Xeon 6138 / 2G / 20G / 300Mbps·2TB 纯 IPv4（月付 $14，本次测试机由 YINNET 免费提供一个月，AS2497 IIJ）08:00 早间与 20:00 晚高峰双时段实测：原生四库家宽、IPPure 5% 极度纯净、IP.SB 88、CF 61/100 且移动晚高峰 67–70ms 稳；但电信晚高峰飙至 176–712ms、绕港 253ms、东京出向 769→180M 且 4K 盘限 6.2k IOPS。",
+      "focus": [
+        "$14/月 · 东京双 ISP",
+        "IPPure 5% / CF 61",
+        "08:00 vs 20:00 IIJ"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/yinnet-jp-vps2-review/",
+      "updated": "2026-12-24"
+    },
+    {
+      "title": "Ravnix 亚特兰大 Legacy EPYC 1GB（$12/年）测评",
+      "desc": "记录亚特兰大 1C EPYC 7702 / 1G / 10G NVMe / 2TB / /56 双栈（LET $12/年，正价 2G $23/年，AS401486）昼夜双时段实测：4K 100.4k IOPS NVMe、human 93.65%、IP.SB 85 全 11 项绿标且 AI/YT 4K 昼夜全通；但美东 Arelion 普通线晚高峰 4/13 丢包、10G 盘紧凑且 25 端口阻断。",
+      "focus": [
+        "$12/年 · 100k NVMe",
+        "human 93.65% / IP.SB 85",
+        "美东纯净落地"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/ravnix-atl-1gb-epyc-review/",
+      "updated": "2026-12-22"
+    },
+    {
+      "title": "DesiVPS 圣何塞 1GB KVM（$18.99/年不限流）测评",
+      "desc": "记录圣何塞 1C E5-2690 v4 / 1G / 25G SSD / 不限流双栈（活动 $18.99/年，常规 $20/年 2TB，AS133619）昼夜双时段实测：真 SSD 17.8k IOPS、洛杉矶 3.11 Gbps、IP.SB 81 且 GPT/Claude/Gemini 与 YT 4K（28.8–41.8M）全通；但普通回程晚高峰联通 228–254ms、3/13 丢包且广播 IP 漂移。",
+      "focus": [
+        "$18.99/年 · 不限流",
+        "双栈 / 25G 真 SSD",
+        "AI+YT 4K 全通"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/desivps-sj-1gb-kvm-review/",
+      "updated": "2026-12-22"
+    },
+    {
+      "title": "LayerOne 坦帕 gc.nano（LET $15.12/年）测评",
+      "desc": "记录坦帕 1C Xeon Gold 5218 / 2G / 20G / 2.92TB 纯 IPv4（LET 活动款 $15.12/年，官网同 2G 档正价年付 $50.40/年，AS31916）昼夜双时段实测：2.3 Gbps 级美欧大口、原生美区 7 大解锁、25 端口可用且 GPT/Claude/Gemini 昼夜全开；但 4K 盘限速 2k IOPS、晚高峰 5/13 大陆节点丢包且风控分歧显著。",
+      "focus": [
+        "$15.12/年 · 2G 内存",
+        "2.3G 美欧大口 / 25 口",
+        "AI 全直开 / 4K 限速"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/layerone-tampa-gc-nano-review/",
+      "updated": "2026-12-22"
+    },
+    {
+      "title": "Lightlayer 圣何塞 SJ-VP04-L（优化网络）测评",
+      "desc": "记录圣何塞 1C1G / 50G SSD / 1TB（常规 $9.90/月、促销 $4.90/月）昼夜双时段实测：连续在线 152 天、电信 CN2 GIA 与移动 CMIN2 晚高峰 0% 丢包；同时披露联通晚高峰切 TATA 308–401ms、4K 限速 1.8k IOPS、GEO 漂移 [SC] 与 CF 95–97 拦 Claude。",
+      "focus": [
+        "电信 CN2 GIA",
+        "移动 CMIN2",
+        "联通晚高峰绕路"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/lightlayer-sj-vp04-l-review/",
+      "updated": "2026-12-22"
+    },
+    {
+      "title": "DMIT LAX.AN4.EB.WEE（$39.90/年）6 个月复测",
+      "desc": "记录洛杉矶 Eyeball 存量活动款半年双时段复测：连续在线 142 天、EPYC 9654 与 2.14 GB/s 磁盘零缩水，三网 9929/CMIN2 晚高峰 13/13 大陆测点 0% 丢包且 IPv4 7 大服务原生全解锁；同时披露 CF 93→97/100 拦 Claude 与 1C1G 轻量边界。",
+      "focus": [
+        "晚高峰 0% 丢包",
+        "9929 / CMIN2",
+        "142 天稳跑"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/dmit-vps-review/",
+      "updated": "2026-12-22"
+    },
+    {
+      "title": "ColoCrossing 洛杉矶 1GB KVM（$11.11/年）测评",
+      "desc": "记录洛杉矶 1C E5-2683 v4 开放 VT-x / 1G+1G Swap / 实给 30G SSD / 20TB 纯 IPv4（活动 $11.11/年，官网常规 $3.95/月，AS36352）早晚双时段实测：0% Steal、4K 13.5k IOPS、洛杉矶 557–647M、6 库精准原生洛杉矶且 GPT/Gemini 直开；但全线 Cogent 普通回程晚高峰联通飙至 227–387ms、5/13 大陆节点丢包、25 端口不可达且 CF 95–96/100 拦 Claude。",
+      "focus": [
+        "$11.11/年 · 30G SSD",
+        "开放 VT-x / 20TB",
+        "Cogent 晚高峰丢包"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/ccs-la-11-11y-review/",
+      "updated": "2026-12-21"
+    },
+    {
+      "title": "ServerHost 纽约水牛城 8GB Linux VPS（$42.99/年）测评",
+      "desc": "记录水牛城 4C Xeon E5-2660 v2 / 8G / 120G NVMe / 不限流量纯 IPv4（优惠码 CM8GBLX 循环 $42.99/年，原价 $288/年，AS36352）昼夜双时段实测：Steal 0%、开放嵌套虚拟化、25 端口 10 大邮局可通、美欧不限流大口稳（纽约 478M / 洛杉矶 448M）；但三网走 AS1299/174 普通回程晚高峰 5/13 大陆测点丢包且 CF 96–98/100 拦 Claude。",
+      "focus": [
+        "$42.99/年 · 4C8G",
+        "不限流 / 25 端口通",
+        "美东普通回程"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/serverhost-buffalo-8g-review/",
+      "updated": "2026-12-21"
+    },
+    {
+      "title": "搬瓦工 10G KVM（$18.74/年绝版老款）6 个月复测",
+      "desc": "保留 2026-06 首测 6 图并补齐 12-20 昼夜双时段、YABS 与真 Chrome 复验（AS25820）：升级 Debian 13 + SierraForest、4K 翻倍至 32.2k IOPS / 1M 3.71 GB/s、LA 跃升至 4.77/7.15 Gbps、IPv4 恢复 Netflix 6 大全解且晚高峰 YT 4K 25M 直播；但 512M 极小内存、普通回程且 CF 91 拦 Claude。",
+      "focus": [
+        "6 个月复测 · $18.74/年",
+        "32k IOPS / LA 7.15G",
+        "6 大全解 / CF 91"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/bandwagonhost-10g-kvm-promo-review/",
+      "updated": "2026-12-20"
+    },
+    {
+      "title": "BuyVM 拉斯维加斯 RYZEN KVM 512M（SLICE 512）测评",
+      "desc": "记录拉斯维加斯 1C Ryzen 9 3900X / 512M / 10G NVMe / 不限流量纯 IPv4（官网 $24/年、实测续费 $30/年，AS53667）昼夜双时段实测：NVMe 4K 148.4k IOPS / 512K 5.26 GB/s、开放嵌套虚拟化、北美大口充裕且 GPT/Claude/Gemini 昼夜直开；但全走 HE 普通回程、晚高峰重庆丢包 50%、仅 457 MiB 内存且传统风控偏高。",
+      "focus": [
+        "$24/年 · 续费$30",
+        "不限流 / 5.26G NVMe",
+        "HE 普通回程"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/buyvm-lv-ryzen-512m-review/",
+      "updated": "2026-12-18"
+    },
+    {
+      "title": "Evoxt 马来西亚吉隆坡 VM-0.5（优质网络+）测评",
+      "desc": "记录吉隆坡 1C EPYC-Genoa 4.29GHz / 512M / 5G NVMe / 1Gbps·250G（官网 $3.49/月·年缴 $37.69 Low Stock，AS149440）昼夜双时段实测：单核 5411、稳跑 59 天、联通 AS9929 + 移动 CMI + 电信 163 晚高峰零抖动且 12/13 大陆节点 0% 丢包；同时披露 512M/5G/250G 极小规格、IPv4 MY/SG 分歧与晚高峰 CF 96/100 拦 Claude。",
+      "focus": [
+        "$3.49/月 · EPYC 5411",
+        "联通 9929 / 0% 丢包",
+        "512M/250G 轻量边界"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/evoxt-kl-my-vm05-review/",
+      "updated": "2026-12-18"
+    },
+    {
+      "title": "Yinnet 荫云新加坡 VPS ②（双原生国际线）测评",
+      "desc": "记录新加坡 2C Xeon 8269CY / 2G / 20G / 1Gbps·4TB 双原生（本次测试机由 YINNET 免费提供一个月，官网常规月付价 16 美元起，AS154690）双时段与 35 目标东南亚专项实测：千兆国际口充裕、IP.SB 89 分、移动 50–82ms 零抖动且东南亚云厂全 0% 丢包；但 4K 磁盘限速 2.0k IOPS、电信联通绕行、大马 TM 晚高峰飙至 84ms 且 CF 96/100 拦 Claude。",
+      "focus": [
+        "$16/月起 · 1Gbps·4TB",
+        "新加坡双原生",
+        "东南亚昼夜专项"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/yinnet-sg-vps2-review/",
+      "updated": "2026-12-18"
+    },
+    {
+      "title": "RackNerd 洛杉矶 2GB KVM（$14/年老款）6 个月复测",
+      "desc": "保留 2026-06 首测 4 图并补齐 2026-12-18 昼夜双时段、YABS 与 24 站真 Chrome 复验（官网常规 2G $35.99/年，AS36352）：升级 Debian 13 稳跑 62 天、硬件零缩水（GB6 452/814、SSD 34.2k IOPS）、IPv4 25 端口仍开放且 GPT/Claude/Gemini 昼夜全通；但 Cogent 普通回程晚高峰 6/13 大陆节点丢包 25%–50%。",
+      "focus": [
+        "6 个月复测 · $14/年",
+        "25 端口开放 / 20TB",
+        "Cogent 晚高峰丢包"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/racknerd-flash-sale-2gb-kvm-vps-review/",
+      "updated": "2026-12-18"
+    },
+    {
+      "title": "VMISS 洛杉矶 CN2 GIA（US.LA.CN2.Basic）6 个月复测",
+      "desc": "记录洛杉矶 1C Broadwell / 1G / 10G / 200M·300G 纯 IPv4（官网 $6 CAD/月起当前缺货，AS979）半年双时段复测：稳跑 183 天、CN2 仍在、原生美 IP 稳开 GPT/Claude/Gemini 与晚高峰 YT 4K（41.8M）；但磁盘 4K 跌至 3.7k IOPS、晚高峰腾讯系局部丢包。",
+      "focus": [
+        "6 个月复测",
+        "原生美 IP + CN2",
+        "磁盘性能回落"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/vmiss-us-la-cn2-basic-review/",
+      "updated": "2026-12-17"
+    },
+    {
+      "title": "VMISS 洛杉矶三网优化 US.LA.TRI.Basic 测评",
+      "desc": "记录洛杉矶 1C EPYC-Milan / 1G / 10G NVMe / 200M·500G 双栈（AS1054，年付 $40 CAD 样机，官网 $8 CAD/月起当前缺货）昼夜双时段实测：联通 9929 + 移动 CMIN2 晚高峰延迟仅差 ±2ms、ping.pe 13 个大陆节点全线 0% 丢包、IP.SB 85 分、CF 49/100 且 GPT/Claude/Gemini 全直开。",
+      "focus": [
+        "晚高峰 0% 丢包",
+        "9929 / CMIN2",
+        "EPYC + AI 全通"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/vmiss-us-la-tri-basic-review/",
+      "updated": "2026-12-17"
+    },
+    {
+      "title": "VMISS 香港国际线路 CN.HK.INTL.Basic 测评",
+      "desc": "记录香港 1C Skylake / 1G / 10G SSD / 500Mbps·1TB 双栈（官网 $30 CAD/年有货，AS967）13:22 白天与 20:25 晚高峰双时段实测：稳跑 182 天、SSD 4K 68.8k IOPS、晚高峰香港 Speedtest 370/207M 且 IPv6 新加坡下行 5.2G；但无大陆优化致电信绕路、晚高峰粤联通飙 560ms、双栈港/加分歧且不支持 GPT/Claude。",
+      "focus": [
+        "$30 CAD/年有货",
+        "500M 国际口",
+        "稳跑 182 天"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/vmiss-cn-hk-intl-basic-review/",
+      "updated": "2026-12-17"
+    },
+    {
+      "title": "YxVM 香港 Eco Basic（$3/月老套餐）测评",
+      "desc": "记录香港 1C Xeon 8259CL / 768M / 5G / 1TB 双栈（老款 $3/月，现售 Eco Standard $5/月起，AS49304）13:13 白天与 22:43 晚高峰双时段实测：香港 ~7.1G / 新加坡 857M 国际大口零衰减、移动回程 58–80ms 且 NF/D+/Gemini 通；但 5G 盘限速 101 MB/s、晚高峰大陆丢包 25%–100% 且 CF 94/100。",
+      "focus": [
+        "$3/月老款 · 现售$5起",
+        "移动 58–80ms",
+        "国际大口子"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/yxvm-hk-eco-basic-review/",
+      "updated": "2026-12-16"
+    },
+    {
+      "title": "NordvaCloud 香港 2C2G 样机 VPS 测评",
+      "desc": "记录香港 2C AMD EPYC / 2G / 40G NVMe（AS133752 Leaseweb HK，官网暂未公开定价）白天与 22:01 晚高峰双时段实测：GB6 1685/3024、香港 ~8.8G / 新加坡 3G 国际大口与华南/华东移动 CMI 直连 14–35ms；但电信绕美 ~300ms、联通 202–258ms、不支持 GPT/Claude 且 CF 晚高峰 96/100。",
+      "focus": [
+        "香港样机未定价",
+        "移动 14–35ms",
+        "亚太 10G 级大口"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/nordvacloud-hk-2c2g-review/",
+      "updated": "2026-12-15"
+    },
+    {
+      "title": "BageVM 洛杉矶 LA2 TINY（$14.69/年）测评",
+      "desc": "记录洛杉矶 1C Ryzen 9950X / 1G DDR5 / 20G NVMe / 1G 口（老款 $14.69/年 5TB，常规 $2.99/月 4TB）昼夜双时段与真人登录实测：单核 5578、4K 123k IOPS、GPT/Claude/Gemini 实测出图零降智且 Netflix DNS 实播可用；但普通国际线晚高峰联通飙至 380–435ms、上海丢包 50%，更适合配合中转作美西落地。",
+      "focus": [
+        "$14.69/年 9950X",
+        "AI/NF 真人实测",
+        "08:00/20:00 对比"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/bagevm-la2-tiny-review/",
+      "updated": "2026-12-15"
+    },
+    {
+      "title": "NordvaCloud 法兰克福 Small VPS 测评",
+      "desc": "记录德国法兰克福 1C6G / 40G NVMe / 5TB（€4.42/月，当前缺货）08:00 白天与 20:00 晚高峰双时段实测：6G 无超售内存、高速 NVMe 与欧洲 ~800M 稳跑，GPT / Gemini / YouTube 直开；但单核实测 2.25GHz / GB6 855 低于标称，移动晚高峰飙至 405ms、电信丢包 12%–30% 且 CF 92/100。",
+      "focus": [
+        "€4.42/月 6G 内存",
+        "08:00/20:00 对比",
+        "当前缺货"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/nordvacloud-de-small-review/",
+      "updated": "2026-12-14"
+    },
+    {
+      "title": "CloudCone 洛杉矶 DC4 年付 $9.5/年测评",
+      "desc": "记录洛杉矶 DC4 1C / 0.5G / 30G / 3TB（$9.5/年、1G 口）昼夜双时段实测：1G 国际口稳跑且 ChatGPT / Gemini 直开、25 端口开放，但全天候经 AS63956 绕路丢包（ITDog 电信 10%–26% 丢包、粤移动绕欧）且 CF 风险 86–89/100。",
+      "focus": [
+        "$9.5/年",
+        "3TB / 1G 口",
+        "昼夜对比"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/cloudcone-la-dc4-9-5y-review/",
+      "updated": "2026-12-13"
+    },
+    {
+      "title": "Haruka 英国一周年限量款 VPS 测评",
+      "desc": "记录英国考文垂 1C1G / 8G / 500Mbps（$14.99/年）昼夜双时段实测：EPYC-Milan 高单核、500M 口稳跑且英国原生 IPv4 直开 ChatGPT / Gemini，但电信连续两晚丢包 11%–36%、8G 盘极紧且 CF 风险 80–89/100。",
+      "focus": [
+        "$14.99/年",
+        "英国原生双栈",
+        "昼夜对比"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/haruka-gb-anniversary-ryzen-review/",
+      "updated": "2026-12-13"
+    },
+    {
+      "title": "Yinnet 荫云美国双 ISP VPS 测评",
+      "desc": "记录美國雙ISP| VPS ①（$32/年续费同价、100Mbps）昼夜双时段实测：洛杉矶原生 AS2914 双 ISP、ChatGPT 与 Gemini 直开，但三网 4837 晚高峰丢包且亚太发速骤降、YouTube 免登录弹机器人验证且 CF 风险 92/100。",
+      "focus": [
+        "$32/年双 ISP",
+        "昼夜对比",
+        "ChatGPT / CF 风控"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/yinnet-us-isp-1-review/",
+      "updated": "2026-12-12"
+    },
+    {
+      "title": "NCCK 首尔双 IP 住宅 VPS 测评",
+      "desc": "记录 KR Residential Pro（$49.90/月，韩国原生住宅 + CN2 双 IPv4）傍晚与 22:00 晚高峰双轮实测：CN2 沪 46–77ms 丢包 0–1%，住宅纯净度 2% 且 ChatGPT 韩区直开，完整拆解双 IP 分工与风控边界。",
+      "focus": [
+        "韩国原生住宅",
+        "CN2 双 IP",
+        "22:00 晚高峰"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/ncck-kr-residential-pro-review/",
+      "updated": "2026-12-11"
+    },
+    {
+      "title": "AkileCloud 圣何塞年付 VPS 测评",
+      "desc": "记录 SJCBGP-1024M（¥40/年、10G 端口）白天与晚高峰双轮实测：国际互联宽裕、4k 磁盘稳，但普通回程晚高峰联通拥堵、1G 无 Swap 易 OOM 且 CF/AI 风控偏高。",
+      "focus": [
+        "¥40/年",
+        "昼夜对比",
+        "AI/CF 风控"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/akilecloud-sjc-bgp-1024m-review/",
+      "updated": "2026-12-10"
+    },
+    {
+      "title": "干杯cloud 家宽 VPS 测评",
+      "desc": "优先看 AT&T AS7018 住宅属性、IP 风险、美国区解锁与 Claude 检测；保留真实账号长期使用边界。",
+      "focus": [
+        "AT&T 住宅出口",
+        "IP 质量",
+        "AI / 流媒体解锁"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/ganbei-cloud-us-residential-vps-review/",
+      "updated": "2026-09-09"
+    },
+    {
+      "title": "西米云 XimiCloud 美国轻量云 A VPS 测评",
+      "desc": "已停运，勿再购买",
+      "focus": [
+        "商家已停运",
+        "¥30/月",
+        "西米云 / XimiCloud"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/ximiyun-us-light-a-review/",
+      "updated": "2026-08-30"
+    },
+    {
+      "title": "SadIDC 洛杉矶 4837 VPS 测评",
+      "desc": "记录 SadIDC 伤心的云 Los.4837 Lv1 的官方套餐、NodeQuality、三网 AS4837 回程、浏览器测速、IP 属性分歧、Claude 环境和 YouTube 4K，重点看低价备用价值与环境泄漏风险。",
+      "focus": [
+        "三网 AS4837",
+        "¥18.88/月",
+        "AI 环境风险"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/sadidc-los-4837-lv1-review/",
+      "updated": "2026-08-22"
+    },
+    {
+      "title": "Bytevirt 日本 ISP VPS 测评",
+      "desc": "记录 Bytevirt VPS-512-KVM-ISP-JP 的官方套餐、NodeQuality、IP 属性、Claude 出口和探针截面，重点看 IIJ ISP 身份、512MB 资源边界与普通回程风险。",
+      "focus": [
+        "AS2497 IIJ",
+        "日本 ISP 出口",
+        "普通回程"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/bytevirt-vps-512-kvm-isp-jp-review/",
+      "updated": "2026-08-05"
+    },
+    {
+      "title": "LisaHost 双 ISP 住宅 IP VPS 测评",
+      "desc": "记录 LisaHost 美国 9929 精品网络双 ISP 住宅 IP VPS 精简版，重点看 AS2914 原生 IP、家宽属性、AI 解锁、9929 / CMIN2 回程和后续风控稳定性。",
+      "focus": [
+        "双 ISP 住宅 IP",
+        "AI 固定出口",
+        "9929 / CMIN2"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/lisahost-us-9929-dual-isp-residential-vps-lite-review/",
+      "updated": "2026-06-24"
+    },
+    {
+      "title": "VMRACK 洛杉矶三网精品测评",
+      "desc": "记录 VMRACK L3.VPS.1C2G.Base 的后台、XY 和 Backtrace 首轮证据，重点看 CN2、9929、CMIN2 回程和后续晚高峰表现。",
+      "focus": [
+        "三网回程",
+        "IP 质量",
+        "晚高峰待补"
+      ],
+      "href": "https://www.vpsknow.com/reviews/vps/vmrack-l3-vps-1c2g-base-review/",
+      "updated": "2026-06-24"
     }
   ],
   "total": 96

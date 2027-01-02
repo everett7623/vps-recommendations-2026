@@ -9,6 +9,8 @@ const data = JSON.parse(readFileSync(join(root, 'data', 'vps.json'), 'utf8'));
 const checkOnly = process.argv.includes('--check');
 
 const esc = (s) => String(s ?? '').replace(/\|/g, '\\|');
+const normLf = (s) => String(s ?? '').replace(/\r\n/g, '\n');
+const escapeShieldsValue = (v) => encodeURIComponent(String(v ?? '').replace(/-/g, '--'));
 const anchor = (s) =>
   s.toLowerCase().replace(/[^\p{L}\p{N} -]/gu, '').trim().replace(/\s+/g, '-');
 
@@ -29,6 +31,14 @@ const cardTable = (list) => [
   ...list.map(
     (p) =>
       `| **${esc(p.name)}** | ${esc(p.desc)} | ${esc(p.badge)} | ${p.reviewUrl ? `[查看测评](${p.reviewUrl})` : '—'} | [官网直达](${p.url}) |`
+  ),
+].join('\n');
+
+const simpleCardTable = (list) => [
+  '| 服务商 | 规则与特点说明 | 标签 | 入口 |',
+  '|---|---|---|---|',
+  ...list.map(
+    (p) => `| **${esc(p.name)}** | ${esc(p.desc)} | ${esc(p.badge)} | [官网直达](${p.url}) |`
   ),
 ].join('\n');
 
@@ -55,7 +65,7 @@ lines.push(`![Stars](https://img.shields.io/github/stars/${REPO_PATH}?style=soci
 lines.push(`![Forks](https://img.shields.io/github/forks/${REPO_PATH}?style=social)`);
 lines.push(`![Included](https://img.shields.io/badge/Included-${data.total}%20Providers-informational)`);
 lines.push(`![Reviews](https://img.shields.io/badge/Reviews-${data.reviewTracks.length}%20Published-success)`);
-lines.push(`![Updated](https://img.shields.io/badge/Data-${encodeURIComponent(data.version)}-blue)`);
+lines.push(`![Updated](https://img.shields.io/badge/Data-${escapeShieldsValue(data.version)}-blue)`);
 lines.push(`![Visitors](https://visitor-badge.laobi.icu/badge?page_id=${LEGACY_VISITOR_ID})`);
 lines.push('[![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)');
 lines.push('');
@@ -63,7 +73,7 @@ lines.push(`> **📌 本项目定位：** VPS 服务商推荐索引与筛选清�
 lines.push('> 如果这个项目对你有帮助，请点个 Star ⭐ 支持一下！');
 lines.push('>');
 lines.push('> 💡 **更全的图文评测、晚高峰实测与选购指南请访问：** [VPSKnow.com/vps-recommendations](https://www.vpsknow.com/vps-recommendations)');
-lines.push(`> 🛠️ **发现涨价/失效/跑路？** [提交 Issue 反馈](https://github.com/${REPO_PATH}/issues/new) · 详见 [收录与风险口径](docs/methodology.md)`);
+lines.push(`> 🛠️ **发现涨价/失效/跑路？** [提交 Issue 反馈](https://github.com/${REPO_PATH}/issues/new/choose) · 详见 [收录与风险口径](docs/methodology.md)`);
 lines.push('');
 lines.push('![OG Preview](public/og-image.svg)');
 lines.push('');
@@ -76,6 +86,8 @@ lines.push('');
 lines.push('- [⚡ 快速选择指南](#-快速选择指南)');
 lines.push('- [🏆 本期主推](#-本期主推)');
 if (data.residential?.length) lines.push('- [🏠 家宽 / ISP 精选](#-家宽--isp-精选)');
+if (data.nat?.length) lines.push('- [🚇 NAT 低价机精选](#-nat-低价机精选)');
+if (data.free?.length) lines.push('- [🎁 免费 VPS 额度指南](#-免费-vps-额度指南)');
 for (const name of categoryNames) {
   const meta = CATEGORY_META[name] || { icon: '📦' };
   lines.push(`- [${meta.icon} ${name}](#${anchor(`${meta.icon} ${name}`)})`);
@@ -121,6 +133,28 @@ if (data.residential?.length) {
   lines.push('');
 }
 
+if (data.nat?.length) {
+  lines.push('## 🚇 NAT 低价机精选');
+  lines.push('');
+  lines.push('共享 IPv4 + 端口转发的极低价机器，适合轻量脚本、探针与中转练手；**不适合**建站或需要独立 IPv4 的业务。');
+  lines.push('');
+  lines.push(simpleCardTable(data.nat));
+  lines.push('');
+  lines.push('---');
+  lines.push('');
+}
+
+if (data.free?.length) {
+  lines.push('## 🎁 免费 VPS 额度指南');
+  lines.push('');
+  lines.push('大厂免费额度规则常有调整，开机前请确认账户资格、主区域限制与预算告警，避免 IPv4、磁盘或出站流量产生额外扣费。');
+  lines.push('');
+  lines.push(simpleCardTable(data.free));
+  lines.push('');
+  lines.push('---');
+  lines.push('');
+}
+
 for (const name of categoryNames) {
   const meta = CATEGORY_META[name] || { icon: '📦', intro: '' };
   const list = data.categories[name];
@@ -140,12 +174,29 @@ for (const name of categoryNames) {
 
 lines.push('## 🧪 实测测评入口');
 lines.push('');
-lines.push('以下测评均发布在 VPSKnow，记录线路回程、晚高峰、IP 属性与价格风险的实测证据：');
+lines.push(`以下共收录 **${data.reviewTracks.length}** 篇 VPSKnow 公开实测，记录线路回程、晚高峰、IP 属性与价格风险证据（优先展示最新 12 篇，其余可展开查看）：`);
 lines.push('');
-lines.push('| 测评 | 关注点 | 链接 |');
-lines.push('|---|---|---|');
-for (const t of data.reviewTracks) {
-  lines.push(`| ${esc(t.title)} | ${esc(t.focus.join(' / '))} | [查看测评](${t.href}) |`);
+
+const RECENT_REVIEWS = 12;
+const reviewRows = (list) => [
+  '| 测评 | 关注点 | 更新 | 链接 |',
+  '|---|---|---|---|',
+  ...list.map(
+    (t) =>
+      `| ${esc(t.title)} | ${esc((t.focus || []).join(' / ') || '实测记录')} | ${esc(t.updated || '—')} | [查看测评](${t.href}) |`
+  ),
+];
+
+lines.push(...reviewRows(data.reviewTracks.slice(0, RECENT_REVIEWS)));
+if (data.reviewTracks.length > RECENT_REVIEWS) {
+  const rest = data.reviewTracks.slice(RECENT_REVIEWS);
+  lines.push('');
+  lines.push(`<details>`);
+  lines.push(`<summary>展开查看其余 ${rest.length} 篇历史实测测评</summary>`);
+  lines.push('');
+  lines.push(...reviewRows(rest));
+  lines.push('');
+  lines.push(`</details>`);
 }
 lines.push('');
 lines.push('---');
@@ -192,13 +243,13 @@ const ogNext = ogCurrent
 
 if (checkOnly) {
   const current = readFileSync(join(root, 'README.md'), 'utf8');
-  if (current !== readme || ogCurrent !== ogNext) {
+  if (normLf(current) !== normLf(readme) || normLf(ogCurrent) !== normLf(ogNext)) {
     console.error('Generated files are out of date. Run: node scripts/generate-readme.js');
     process.exit(1);
   }
   console.log('README.md and public/og-image.svg are up to date.');
 } else {
   writeFileSync(join(root, 'README.md'), readme);
-  if (ogCurrent !== ogNext) writeFileSync(ogPath, ogNext);
-  console.log(`Wrote README.md (${readme.length} chars, ${data.total} providers, year=${DISPLAY_YEAR}).`);
+  if (normLf(ogCurrent) !== normLf(ogNext)) writeFileSync(ogPath, normLf(ogNext));
+  console.log(`Wrote README.md (${readme.length} chars, ${data.total} providers, ${data.reviewTracks.length} reviews, year=${DISPLAY_YEAR}).`);
 }

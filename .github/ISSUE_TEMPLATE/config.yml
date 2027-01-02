@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 先看贡献指南与数据同步说明
+    url: https://github.com/everett7623/vps-recommendations/blob/main/CONTRIBUTING.md
+    about: 了解 VPSKnow 上游同步机制、事实核验要求与 PR 规范
+  - name: ❓ 常见问题与选型说明
+    url: https://github.com/everett7623/vps-recommendations/blob/main/docs/faq.md
+    about: 查看价格口径、家宽/ISP 限制、NAT 与免费额度边界说明
